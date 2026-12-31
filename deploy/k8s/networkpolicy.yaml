@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: mensetsu-studio-web
+  namespace: mensetsu-studio
+  labels:
+    app.kubernetes.io/name: mensetsu-studio
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: mensetsu-studio
+      app.kubernetes.io/component: web
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    # Allow HTTP traffic to container port 8080 from Ingress controllers or same cluster
+    - ports:
+        - protocol: TCP
+          port: 8080
+  egress:
+    # Static Nginx frontend needs no outbound connections; keep empty for default-deny egress
+    []

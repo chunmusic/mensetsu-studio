@@ -1,0 +1,8303 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Structured Japanese Job Interview Study Cards with token-level furigana segments, personalization slots, vocabulary, and etiquette guide.",
+  "stats": {
+    "total_interview_cards": 24,
+    "original_source_cards": 5,
+    "expanded_new_cards": 19,
+    "etiquette_modules": 5
+  },
+  "interview_cards": [
+    {
+      "id": "core_01_five_year_goal",
+      "sort_order": 1,
+      "source": "uploaded_original",
+      "category": "core",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "5年後",
+            "r": "ごねんご"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "目標",
+            "r": "もくひょう"
+          }
+        ],
+        "plain_jp": "5年後の目標",
+        "subtitle_en": "FIVE-YEAR CAREER GOAL"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "当社",
+            "r": "とうしゃ"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "5年間",
+            "r": "ごねんかん"
+          },
+          {
+            "t": "働",
+            "r": "はたら"
+          },
+          {
+            "t": "いた"
+          },
+          {
+            "t": "後",
+            "r": "あと"
+          },
+          {
+            "t": "、どのような"
+          },
+          {
+            "t": "人材",
+            "r": "じんざい"
+          },
+          {
+            "t": "になっていたいですか。"
+          }
+        ],
+        "plain_jp": "当社で5年間働いた後、どのような人材になっていたいですか。",
+        "translations": {
+          "en": "What kind of professional do you hope to become after working for our company for five years?",
+          "th": "หลังจากทำงานกับบริษัทของเราเป็นเวลา 5 ปี คุณอยากเติบโตเป็นบุคลากรแบบไหน?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "5年後",
+              "r": "ごねんご"
+            },
+            {
+              "t": "には、"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "必要",
+              "r": "ひつよう"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "知識",
+              "r": "ちしき"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "身",
+              "r": "み"
+            },
+            {
+              "t": "につけ、"
+            },
+            {
+              "t": "安心",
+              "r": "あんしん"
+            },
+            {
+              "t": "して"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "任",
+              "r": "まか"
+            },
+            {
+              "t": "せていただける"
+            },
+            {
+              "t": "人材",
+              "r": "じんざい"
+            },
+            {
+              "t": "になりたいです。"
+            }
+          ],
+          [
+            {
+              "t": "また、"
+            },
+            {
+              "t": "後輩",
+              "r": "こうはい"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "教",
+              "r": "おし"
+            },
+            {
+              "t": "えられるようになり、"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "方々",
+              "r": "かたがた"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "信頼",
+              "r": "しんらい"
+            },
+            {
+              "t": "され、"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "貢献",
+              "r": "こうけん"
+            },
+            {
+              "t": "できる"
+            },
+            {
+              "t": "存在",
+              "r": "そんざい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "目指",
+              "r": "めざ"
+            },
+            {
+              "t": "したいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "5年後には、仕事に必要な知識と技術を身につけ、安心して仕事を任せていただける人材になりたいです。",
+          "また、後輩に仕事を教えられるようになり、周りの方々から信頼され、御社に貢献できる存在を目指したいと考えております。"
+        ],
+        "translations": {
+          "en": [
+            "In five years, I hope to have acquired the knowledge and skills needed for my work and to become someone who can be trusted with responsibilities.",
+            "I also hope to be able to teach junior colleagues, earn the trust of those around me, and become a valuable member who contributes to your company."
+          ],
+          "th": [
+            "ในอีก 5 ปีข้างหน้า ผม/ดิฉันอยากสั่งสมความรู้และทักษะที่จำเป็นต่องาน และเติบโตเป็นบุคลากรที่สามารถได้รับความไว้วางใจให้รับผิดชอบงานได้อย่างสบายใจครับ/ค่ะ",
+            "นอกจากนี้ อยากสามารถสอนงานรุ่นน้องได้ ได้รับความเชื่อใจจากคนรอบข้าง และตั้งเป้าหมายเป็นบุคลากรที่มีคุณค่าและสร้างประโยชน์ให้กับบริษัทของคุณได้ครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Checks long-term retention (visa ROI / SSW Type 1 to Type 2 growth) and ambition to grow from learner to trusted contributor.",
+        "th": "ตรวจสอบความตั้งใจในการทำงานระยะยาว (สำคัญต่อการขอวีซ่าและต่อยอดเฉพาะทาง) และทัศนคติในการพัฒนาตัวเอง"
+      },
+      "key_vocab": [
+        {
+          "word": "人材",
+          "reading": "じんざい",
+          "meaning_en": "human resource / valuable professional",
+          "keigo": false
+        },
+        {
+          "word": "身につける",
+          "reading": "みにつける",
+          "meaning_en": "to acquire (skills/knowledge)",
+          "keigo": false
+        },
+        {
+          "word": "任せていただける",
+          "reading": "まかせていただける",
+          "meaning_en": "to be graciously entrusted with",
+          "keigo": true
+        },
+        {
+          "word": "後輩",
+          "reading": "こうはい",
+          "meaning_en": "junior colleague",
+          "keigo": false
+        },
+        {
+          "word": "貢献",
+          "reading": "こうけん",
+          "meaning_en": "contribution",
+          "keigo": false
+        },
+        {
+          "word": "御社",
+          "reading": "おんしゃ",
+          "meaning_en": "your company (spoken interview only)",
+          "keigo": true
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "その"
+            },
+            {
+              "t": "目標",
+              "r": "もくひょう"
+            },
+            {
+              "t": "のために、"
+            },
+            {
+              "t": "今",
+              "r": "いま"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "していることはありますか。"
+            }
+          ],
+          "plain_jp": "その目標のために、今から努力していることはありますか。",
+          "translations": {
+            "en": "What are you already doing now to work toward that goal?",
+            "th": "เพื่อไปให้ถึงเป้าหมายนั้น ตอนนี้คุณกำลังพยายามทำอะไรอยู่บ้าง?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core_02_self_intro_concise",
+      "sort_order": 2,
+      "source": "uploaded_original",
+      "category": "core",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "baito"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "自己紹介",
+            "r": "じこしょうかい"
+          },
+          {
+            "t": "（"
+          },
+          {
+            "t": "基本版",
+            "r": "きほんばん"
+          },
+          {
+            "t": "）"
+          }
+        ],
+        "plain_jp": "自己紹介（基本版）",
+        "subtitle_en": "SELF-INTRODUCTION | CONCISE TEMPLATE"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "自己紹介",
+            "r": "じこしょうかい"
+          },
+          {
+            "t": "をお"
+          },
+          {
+            "t": "願",
+            "r": "ねが"
+          },
+          {
+            "t": "いします。"
+          }
+        ],
+        "plain_jp": "自己紹介をお願いします。",
+        "translations": {
+          "en": "Please introduce yourself.",
+          "th": "กรุณาแนะนำตัวครับ/ค่ะ"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "面接",
+              "r": "めんせつ"
+            },
+            {
+              "t": "のお"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "をいただき、"
+            },
+            {
+              "t": "誠",
+              "r": "まこと"
+            },
+            {
+              "t": "にありがとうございます。それでは、"
+            },
+            {
+              "t": "自己紹介",
+              "r": "じこしょうかい"
+            },
+            {
+              "t": "をさせていただきます。"
+            }
+          ],
+          [
+            {
+              "t": "はじめまして。"
+            },
+            {
+              "slot": "NAME_KATAKANA"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "します。"
+            },
+            {
+              "slot": "AGE"
+            },
+            {
+              "t": "歳",
+              "r": "さい"
+            },
+            {
+              "t": "です。"
+            }
+          ],
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きながら、"
+            },
+            {
+              "t": "新",
+              "r": "あたら"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "知識",
+              "r": "ちしき"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "身",
+              "r": "み"
+            },
+            {
+              "t": "につけたいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "重",
+              "r": "かさ"
+            },
+            {
+              "t": "ね、"
+            },
+            {
+              "t": "責任",
+              "r": "せきにん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "持",
+              "r": "も"
+            },
+            {
+              "t": "って"
+            },
+            {
+              "t": "一生懸命",
+              "r": "いっしょうけんめい"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きたいと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っております。"
+            }
+          ],
+          [
+            {
+              "t": "以上",
+              "r": "いじょう"
+            },
+            {
+              "t": "です。どうぞよろしくお"
+            },
+            {
+              "t": "願",
+              "r": "ねが"
+            },
+            {
+              "t": "いいたします。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "本日は面接のお時間をいただき、誠にありがとうございます。それでは、自己紹介をさせていただきます。",
+          "はじめまして。ラマ・ブッダと申します。23歳です。",
+          "私は日本で働きながら、新しい知識や技術を身につけたいと考えております。毎日努力を重ね、責任を持って一生懸命働きたいと思っております。",
+          "以上です。どうぞよろしくお願いいたします。"
+        ],
+        "translations": {
+          "en": [
+            "Thank you very much for taking the time to interview me today. With your permission, I would like to introduce myself.",
+            "Nice to meet you. My name is {{NAME_KATAKANA}}, and I am {{AGE}} years old.",
+            "I would like to acquire new knowledge and skills while working in Japan. I intend to make continuous efforts every day and work hard with a strong sense of responsibility.",
+            "That concludes my introduction. Thank you for your kind consideration."
+          ],
+          "th": [
+            "ขอบคุณเป็นอย่างยิ่งที่สละเวลาสัมภาษณ์ในวันนี้ครับ/ค่ะ ขอโอกาสแนะนำตัวครับ/ค่ะ",
+            "ยินดีที่ได้รู้จักครับ/ค่ะ ผม/ดิฉันชื่อ {{NAME_KATAKANA}} อายุ {{AGE}} ปีครับ/ค่ะ",
+            "ผม/ดิฉันตั้งใจจะเรียนรู้ความรู้และทักษะใหม่ๆ ควบคู่ไปกับการทำงานที่ประเทศญี่ปุ่น จะพยายามพัฒนาตัวเองทุกวัน และตั้งใจทำงานอย่างเต็มที่ด้วยความรับผิดชอบครับ/ค่ะ",
+            "ขอจบการแนะนำตัวเพียงเท่านี้ครับ/ค่ะ ขอฝากเนื้อฝากตัวด้วยครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "NAME_KATAKANA",
+        "AGE"
+      ],
+      "slot_defaults": {
+        "NAME_KATAKANA": [
+          {
+            "t": "ラマ・ブッダ"
+          }
+        ],
+        "AGE": [
+          {
+            "t": "23"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Assesses first impression, posture, voice clarity, basic Japanese etiquette, and sincerity.",
+        "th": "ประเมินความประทับใจแรก ท่าทาง น้ำเสียง มารยาทพื้นฐานแบบญี่ปุ่น และความจริงใจ"
+      },
+      "key_vocab": [
+        {
+          "word": "誠にありがとうございます",
+          "reading": "まことにありがとうございます",
+          "meaning_en": "thank you very much (formal)",
+          "keigo": true
+        },
+        {
+          "word": "〜と申します",
+          "reading": "〜ともうします",
+          "meaning_en": "my name is ~ (humble)",
+          "keigo": true
+        },
+        {
+          "word": "努力を重ねる",
+          "reading": "どりょくをかさねる",
+          "meaning_en": "to make steady daily efforts",
+          "keigo": false
+        },
+        {
+          "word": "一生懸命",
+          "reading": "いっしょうけんめい",
+          "meaning_en": "with all one's might",
+          "keigo": false
+        },
+        {
+          "word": "以上です",
+          "reading": "いじょうです",
+          "meaning_en": "that concludes my answer",
+          "keigo": true
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "のどのようなところに"
+            },
+            {
+              "t": "興味",
+              "r": "きょうみ"
+            },
+            {
+              "t": "がありますか。"
+            }
+          ],
+          "plain_jp": "日本のどのようなところに興味がありますか。",
+          "translations": {
+            "en": "What aspects of Japan are you interested in?",
+            "th": "คุณสนใจเรื่องอะไรในประเทศญี่ปุ่นเป็นพิเศษ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core_03_self_intro_detailed",
+      "sort_order": 3,
+      "source": "uploaded_original",
+      "category": "core",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "自己紹介",
+            "r": "じこしょうかい"
+          },
+          {
+            "t": "（"
+          },
+          {
+            "t": "詳細",
+            "r": "しょうさい"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "趣味",
+            "r": "しゅみ"
+          },
+          {
+            "t": "あり"
+          },
+          {
+            "t": "版",
+            "r": "ばん"
+          },
+          {
+            "t": "）"
+          }
+        ],
+        "plain_jp": "自己紹介（詳細・趣味あり版）",
+        "subtitle_en": "SELF-INTRODUCTION | DETAILED TEMPLATE"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "自己紹介",
+            "r": "じこしょうかい"
+          },
+          {
+            "t": "をお"
+          },
+          {
+            "t": "願",
+            "r": "ねが"
+          },
+          {
+            "t": "いします。"
+          }
+        ],
+        "plain_jp": "自己紹介をお願いします。",
+        "translations": {
+          "en": "Please introduce yourself.",
+          "th": "กรุณาแนะนำตัวครับ/ค่ะ"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "面接",
+              "r": "めんせつ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "機会",
+              "r": "きかい"
+            },
+            {
+              "t": "をいただき、"
+            },
+            {
+              "t": "誠",
+              "r": "まこと"
+            },
+            {
+              "t": "にありがとうございます。それでは、"
+            },
+            {
+              "t": "自己紹介",
+              "r": "じこしょうかい"
+            },
+            {
+              "t": "をさせていただきます。"
+            }
+          ],
+          [
+            {
+              "t": "はじめまして。"
+            },
+            {
+              "slot": "NAME_KATAKANA"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "します。"
+            },
+            {
+              "slot": "AGE"
+            },
+            {
+              "t": "歳",
+              "r": "さい"
+            },
+            {
+              "t": "です。"
+            }
+          ],
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "真面目",
+              "r": "まじめ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "責任感",
+              "r": "せきにんかん"
+            },
+            {
+              "t": "があり、"
+            },
+            {
+              "t": "新",
+              "r": "あたら"
+            },
+            {
+              "t": "しいことを"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "ぶことが"
+            },
+            {
+              "t": "好",
+              "r": "す"
+            },
+            {
+              "t": "きです。"
+            },
+            {
+              "t": "趣味",
+              "r": "しゅみ"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "slot": "HOBBY_1"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "slot": "HOBBY_2"
+            },
+            {
+              "t": "です。"
+            },
+            {
+              "slot": "HOBBY_1"
+            },
+            {
+              "t": "では"
+            },
+            {
+              "t": "工夫",
+              "r": "くふう"
+            },
+            {
+              "t": "すること、"
+            },
+            {
+              "slot": "HOBBY_2"
+            },
+            {
+              "t": "では"
+            },
+            {
+              "t": "継続",
+              "r": "けいぞく"
+            },
+            {
+              "t": "して"
+            },
+            {
+              "t": "練習",
+              "r": "れんしゅう"
+            },
+            {
+              "t": "することを"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "にしています。"
+            }
+          ],
+          [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きながら、"
+            },
+            {
+              "t": "日本語能力",
+              "r": "にほんごのうりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "高",
+              "r": "たか"
+            },
+            {
+              "t": "め、"
+            },
+            {
+              "t": "新",
+              "r": "あたら"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "知識",
+              "r": "ちしき"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "身",
+              "r": "み"
+            },
+            {
+              "t": "につけたいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            },
+            {
+              "t": "職場",
+              "r": "しょくば"
+            },
+            {
+              "t": "のルールを"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "人",
+              "r": "ひと"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "協力",
+              "r": "きょうりょく"
+            },
+            {
+              "t": "しながら、"
+            },
+            {
+              "t": "責任",
+              "r": "せきにん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "持",
+              "r": "も"
+            },
+            {
+              "t": "って"
+            },
+            {
+              "t": "一生懸命",
+              "r": "いっしょうけんめい"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きたいと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っております。"
+            }
+          ],
+          [
+            {
+              "t": "以上",
+              "r": "いじょう"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "自己紹介",
+              "r": "じこしょうかい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "終",
+              "r": "お"
+            },
+            {
+              "t": "わらせていただきます。どうぞよろしくお"
+            },
+            {
+              "t": "願",
+              "r": "ねが"
+            },
+            {
+              "t": "いいたします。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "本日は面接の機会をいただき、誠にありがとうございます。それでは、自己紹介をさせていただきます。",
+          "はじめまして。ケー・シー・サイレジャと申します。19歳です。",
+          "私は真面目で責任感があり、新しいことを学ぶことが好きです。趣味は料理とダンスです。料理では工夫すること、ダンスでは継続して練習することを大切にしています。",
+          "日本で働きながら、日本語能力を高め、新しい知識や技術を身につけたいと考えております。職場のルールを守り、周りの人と協力しながら、責任を持って一生懸命働きたいと思っております。",
+          "以上で自己紹介を終わらせていただきます。どうぞよろしくお願いいたします。"
+        ],
+        "translations": {
+          "en": [
+            "Thank you very much for giving me the opportunity to attend this interview today. Please allow me to introduce myself.",
+            "Nice to meet you. My name is {{NAME_KATAKANA}}, and I am {{AGE}} years old.",
+            "I am diligent, responsible, and eager to learn new things. My hobbies are {{HOBBY_1}} and {{HOBBY_2}}. I value being creative in {{HOBBY_1}} and practicing consistently in {{HOBBY_2}}.",
+            "While working in Japan, I would like to improve my Japanese language skills and acquire new knowledge and technical skills. I intend to follow workplace rules, cooperate with others, and work hard with a strong sense of responsibility.",
+            "That concludes my self-introduction. Thank you for your kind consideration."
+          ],
+          "th": [
+            "ขอบคุณเป็นอย่างยิ่งที่มอบโอกาสให้เข้ารับการสัมภาษณ์ในวันนี้ครับ/ค่ะ ขอโอกาสแนะนำตัวครับ/ค่ะ",
+            "ยินดีที่ได้รู้จักครับ/ค่ะ ผม/ดิฉันชื่อ {{NAME_KATAKANA}} อายุ {{AGE}} ปีครับ/ค่ะ",
+            "ผม/ดิฉันเป็นคนจริงจัง มีความรับผิดชอบ และชอบเรียนรู้สิ่งใหม่ๆ งานอดิเรกคือ {{HOBBY_1}} และ {{HOBBY_2}} โดยให้ความสำคัญกับความคิดสร้างสรรค์ใน {{HOBBY_1}} และการฝึกฝนอย่างต่อเนื่องใน {{HOBBY_2}} ครับ/ค่ะ",
+            "ขณะทำงานที่ญี่ปุ่น ผม/ดิฉันอยากพัฒนาทักษะภาษาญี่ปุ่นพร้อมทั้งเรียนรู้ความรู้และทักษะใหม่ๆ ตั้งใจจะรักษากฎระเบียบของที่ทำงาน ร่วมมือกับคนรอบข้าง และทำงานอย่างเต็มที่ด้วยความรับผิดชอบครับ/ค่ะ",
+            "ขอจบการแนะนำตัวเพียงเท่านี้ครับ/ค่ะ ขอฝากเนื้อฝากตัวด้วยครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "NAME_KATAKANA",
+        "AGE",
+        "HOBBY_1",
+        "HOBBY_2"
+      ],
+      "slot_defaults": {
+        "NAME_KATAKANA": [
+          {
+            "t": "ケー・シー・サイレジャ"
+          }
+        ],
+        "AGE": [
+          {
+            "t": "19"
+          }
+        ],
+        "HOBBY_1": [
+          {
+            "t": "料理",
+            "r": "りょうり"
+          }
+        ],
+        "HOBBY_2": [
+          {
+            "t": "ダンス"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Connects personality and hobbies to workplace values like creativity (工夫) and consistency (継続).",
+        "th": "เชื่อมโยงงานอดิเรกเข้ากับจุดแข็งในการทำงาน เช่น ความคิดสร้างสรรค์ (工夫) และความสม่ำเสมอ (継続) ทำให้คำตอบน่าจดจำ"
+      },
+      "key_vocab": [
+        {
+          "word": "機会",
+          "reading": "きかい",
+          "meaning_en": "opportunity",
+          "keigo": false
+        },
+        {
+          "word": "工夫する",
+          "reading": "くふうする",
+          "meaning_en": "to devise / be creative",
+          "keigo": false
+        },
+        {
+          "word": "継続する",
+          "reading": "けいぞくする",
+          "meaning_en": "to continue consistently",
+          "keigo": false
+        },
+        {
+          "word": "終わらせていただきます",
+          "reading": "おわらせていただきます",
+          "meaning_en": "allow me to conclude (humble)",
+          "keigo": true
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "その"
+            },
+            {
+              "t": "趣味",
+              "r": "しゅみ"
+            },
+            {
+              "t": "はどのくらい"
+            },
+            {
+              "t": "続",
+              "r": "つづ"
+            },
+            {
+              "t": "けていますか。"
+            }
+          ],
+          "plain_jp": "その趣味はどのくらい続けていますか。",
+          "translations": {
+            "en": "How long have you been practicing that hobby?",
+            "th": "คุณทำกิจกรรมงานอดิเรกนั้นมานานแค่ไหนแล้ว?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core_04_strengths_weaknesses",
+      "sort_order": 4,
+      "source": "uploaded_original",
+      "category": "core",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "長所",
+            "r": "ちょうしょ"
+          },
+          {
+            "t": "と"
+          },
+          {
+            "t": "短所",
+            "r": "たんしょ"
+          }
+        ],
+        "plain_jp": "長所と短所",
+        "subtitle_en": "STRENGTHS & WEAKNESSES"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "あなたの"
+          },
+          {
+            "t": "長所",
+            "r": "ちょうしょ"
+          },
+          {
+            "t": "と"
+          },
+          {
+            "t": "短所",
+            "r": "たんしょ"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "教",
+            "r": "おし"
+          },
+          {
+            "t": "えてください。"
+          }
+        ],
+        "plain_jp": "あなたの長所と短所を教えてください。",
+        "translations": {
+          "en": "Please tell me about your strengths and weaknesses.",
+          "th": "ช่วยบอกข้อดีและข้อเสียของคุณให้ฟังหน่อยครับ/ค่ะ"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "長所",
+              "r": "ちょうしょ"
+            },
+            {
+              "t": "は、"
+            },
+            {
+              "t": "真面目",
+              "r": "まじめ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "責任感",
+              "r": "せきにんかん"
+            },
+            {
+              "t": "があり、"
+            },
+            {
+              "t": "最後",
+              "r": "さいご"
+            },
+            {
+              "t": "まで"
+            },
+            {
+              "t": "諦",
+              "r": "あきら"
+            },
+            {
+              "t": "めずに"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "できるところです。"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "では、"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "やルールを"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "人",
+              "r": "ひと"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "協力",
+              "r": "きょうりょく"
+            },
+            {
+              "t": "することを"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "にしています。"
+            }
+          ],
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "短所",
+              "r": "たんしょ"
+            },
+            {
+              "t": "は、"
+            },
+            {
+              "t": "新",
+              "r": "あたら"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "環境",
+              "r": "かんきょう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "慣",
+              "r": "な"
+            },
+            {
+              "t": "れるまで"
+            },
+            {
+              "t": "少",
+              "r": "すこ"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "がかかるところです。しかし、"
+            },
+            {
+              "t": "分",
+              "r": "わ"
+            },
+            {
+              "t": "からないことは"
+            },
+            {
+              "t": "自分",
+              "r": "じぶん"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "質問",
+              "r": "しつもん"
+            },
+            {
+              "t": "し、"
+            },
+            {
+              "t": "積極的",
+              "r": "せっきょくてき"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "ぶことで、"
+            },
+            {
+              "t": "早",
+              "r": "はや"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "慣",
+              "r": "な"
+            },
+            {
+              "t": "れるように"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "しています。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "私の長所は、真面目で責任感があり、最後まで諦めずに努力できるところです。仕事では、時間やルールを守り、周りの人と協力することを大切にしています。",
+          "私の短所は、新しい環境に慣れるまで少し時間がかかるところです。しかし、分からないことは自分から質問し、積極的に学ぶことで、早く慣れるように努力しています。"
+        ],
+        "translations": {
+          "en": [
+            "My strength is that I am diligent and responsible, and I keep working hard without giving up. At work, I value punctuality, following rules, and cooperating with others.",
+            "My weakness is that it takes me a little time to adjust to a new environment. However, I make an effort to adapt quickly by asking questions when I am unsure and actively learning."
+          ],
+          "th": [
+            "ข้อดีของผม/ดิฉันคือเป็นคนจริงจัง มีความรับผิดชอบ และพยายามจนถึงที่สุดโดยไม่ยอมแพ้ ในการทำงานให้ความสำคัญกับการตรงต่อเวลา การรักษากฎระเบียบ และการร่วมมือกับคนรอบข้างครับ/ค่ะ",
+            "ข้อเสียคืออาจต้องใช้เวลาสักเล็กน้อยในการปรับตัวเข้ากับสภาพแวดล้อมใหม่ อย่างไรก็ตาม ผม/ดิฉันพยายามปรับตัวให้เร็วขึ้นด้วยการกล้าถามเมื่อไม่เข้าใจและกระตือรือร้นในการเรียนรู้ครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Evaluates self-awareness and whether you proactively mitigate weaknesses rather than making excuses.",
+        "th": "ดูการรู้จักตัวเองและวิธีแก้ไขข้อเสียอย่างเป็นรูปธรรม (ไม่แก้ตัวและไม่เลือกข้อเสียร้ายแรง)"
+      },
+      "key_vocab": [
+        {
+          "word": "長所",
+          "reading": "ちょうしょ",
+          "meaning_en": "strength",
+          "keigo": false
+        },
+        {
+          "word": "短所",
+          "reading": "たんしょ",
+          "meaning_en": "weakness",
+          "keigo": false
+        },
+        {
+          "word": "諦めずに",
+          "reading": "あきらめずに",
+          "meaning_en": "without giving up",
+          "keigo": false
+        },
+        {
+          "word": "環境",
+          "reading": "かんきょう",
+          "meaning_en": "environment",
+          "keigo": false
+        },
+        {
+          "word": "積極的に",
+          "reading": "せっきょくてきに",
+          "meaning_en": "proactively / actively",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "その"
+            },
+            {
+              "t": "長所",
+              "r": "ちょうしょ"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "活",
+              "r": "い"
+            },
+            {
+              "t": "きた"
+            },
+            {
+              "t": "具体的",
+              "r": "ぐたいてき"
+            },
+            {
+              "t": "なエピソードを"
+            },
+            {
+              "t": "教",
+              "r": "おし"
+            },
+            {
+              "t": "えてください。"
+            }
+          ],
+          "plain_jp": "その長所が活きた具体的なエピソードを教えてください。",
+          "translations": {
+            "en": "Could you share a concrete episode where that strength helped you?",
+            "th": "ช่วยเล่าเหตุการณ์จริงที่ข้อดีนั้นช่วยให้คุณทำงานสำเร็จได้ไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "core_05_reason_for_japan",
+      "sort_order": 5,
+      "source": "uploaded_original",
+      "category": "motivation",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "へ"
+          },
+          {
+            "t": "行",
+            "r": "い"
+          },
+          {
+            "t": "きたい"
+          },
+          {
+            "t": "理由",
+            "r": "りゆう"
+          }
+        ],
+        "plain_jp": "日本へ行きたい理由",
+        "subtitle_en": "REASON FOR GOING TO JAPAN"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "どうして"
+          },
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "へ"
+          },
+          {
+            "t": "行",
+            "r": "い"
+          },
+          {
+            "t": "きたいのですか。"
+          }
+        ],
+        "plain_jp": "どうして日本へ行きたいのですか。",
+        "translations": {
+          "en": "Why do you want to go to Japan?",
+          "th": "ทำไมถึงอยากไปทำงานที่ประเทศญี่ปุ่น?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "高",
+              "r": "たか"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "対",
+              "r": "たい"
+            },
+            {
+              "t": "する"
+            },
+            {
+              "t": "真面目",
+              "r": "まじめ"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "姿勢",
+              "r": "しせい"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "魅力",
+              "r": "みりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "感",
+              "r": "かん"
+            },
+            {
+              "t": "じ、"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きたいと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "いました。"
+            }
+          ],
+          [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きながら、"
+            },
+            {
+              "t": "日本語能力",
+              "r": "にほんごのうりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "高",
+              "r": "たか"
+            },
+            {
+              "t": "め、"
+            },
+            {
+              "t": "新",
+              "r": "あたら"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "知識",
+              "r": "ちしき"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "身",
+              "r": "み"
+            },
+            {
+              "t": "につけたいです。そして、"
+            },
+            {
+              "t": "職場",
+              "r": "しょくば"
+            },
+            {
+              "t": "のルールを"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "人",
+              "r": "ひと"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "協力",
+              "r": "きょうりょく"
+            },
+            {
+              "t": "しながら、"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "貢献",
+              "r": "こうけん"
+            },
+            {
+              "t": "できる"
+            },
+            {
+              "t": "人材",
+              "r": "じんざい"
+            },
+            {
+              "t": "になりたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "日本の高い技術や仕事に対する真面目な姿勢に魅力を感じ、日本で働きたいと思いました。",
+          "日本で働きながら、日本語能力を高め、新しい知識や技術を身につけたいです。そして、職場のルールを守り、周りの人と協力しながら、御社に貢献できる人材になりたいです。"
+        ],
+        "translations": {
+          "en": [
+            "I want to work in Japan because I admire its advanced technology and dedicated approach to work.",
+            "While working in Japan, I would like to improve my Japanese language skills and acquire new knowledge and technical skills. I also want to follow workplace rules, cooperate with others, and become a valuable employee who contributes to your company."
+          ],
+          "th": [
+            "ผม/ดิฉันประทับใจในเทคโนโลยีขั้นสูงและทัศนคติที่จริงจังต่อการทำงานของประเทศญี่ปุ่น จึงอยากมาทำงานที่ญี่ปุ่นครับ/ค่ะ",
+            "ขณะทำงานที่ญี่ปุ่น อยากพัฒนาความสามารถด้านภาษาญี่ปุ่นและเรียนรู้ความรู้กับทักษะใหม่ๆ พร้อมทั้งรักษากฎระเบียบ ร่วมมือกับเพื่อนร่วมงาน และเป็นบุคลากรที่สร้างประโยชน์ให้บริษัทของคุณได้ครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Checks serious career motivation and respect for Japanese work discipline rather than casual tourism.",
+        "th": "คัดกรองผู้ที่มีความตั้งใจทำงานจริงและเคารพวินัยการทำงานแบบญี่ปุ่น ไม่ใช่แค่มาท่องเที่ยว"
+      },
+      "key_vocab": [
+        {
+          "word": "姿勢",
+          "reading": "しせい",
+          "meaning_en": "attitude / posture toward work",
+          "keigo": false
+        },
+        {
+          "word": "魅力を感じる",
+          "reading": "みりょくをかんじる",
+          "meaning_en": "to feel drawn to / admire",
+          "keigo": false
+        },
+        {
+          "word": "職場",
+          "reading": "しょくば",
+          "meaning_en": "workplace",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "文化",
+              "r": "ぶんか"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "で、"
+            },
+            {
+              "t": "特",
+              "r": "とく"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "尊敬",
+              "r": "そんけい"
+            },
+            {
+              "t": "しているところはありますか。"
+            }
+          ],
+          "plain_jp": "日本の文化や仕事で、特に尊敬しているところはありますか。",
+          "translations": {
+            "en": "Is there anything in Japanese culture or work ethics you especially respect?",
+            "th": "ในวัฒนธรรมหรือการทำงานของญี่ปุ่น มีเรื่องไหนที่คุณนับถือเป็นพิเศษไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mot_06_why_this_company",
+      "sort_order": 6,
+      "source": "created_expansion",
+      "category": "motivation",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "志望動機",
+            "r": "しぼうどうき"
+          }
+        ],
+        "plain_jp": "志望動機",
+        "subtitle_en": "WHY THIS COMPANY"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "どうして"
+          },
+          {
+            "t": "当社",
+            "r": "とうしゃ"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "志望",
+            "r": "しぼう"
+          },
+          {
+            "t": "しましたか。"
+          }
+        ],
+        "plain_jp": "どうして当社を志望しましたか。",
+        "translations": {
+          "en": "Why did you apply to our company?",
+          "th": "ทำไมถึงสมัครงานกับบริษัทของเรา?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "丁寧",
+              "r": "ていねい"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "づくりと、チームワークを"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "にする"
+            },
+            {
+              "t": "社風",
+              "r": "しゃふう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "強",
+              "r": "つよ"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "魅力",
+              "r": "みりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "感",
+              "r": "かん"
+            },
+            {
+              "t": "じ、"
+            },
+            {
+              "t": "志望",
+              "r": "しぼう"
+            },
+            {
+              "t": "いたしました。"
+            }
+          ],
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "は、"
+            },
+            {
+              "slot": "TARGET_INDUSTRY"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "強",
+              "r": "つよ"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "関心",
+              "r": "かんしん"
+            },
+            {
+              "t": "があります。これまで"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "んできた"
+            },
+            {
+              "t": "日本語",
+              "r": "にほんご"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "真面目",
+              "r": "まじめ"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "姿勢",
+              "r": "しせい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "活",
+              "r": "い"
+            },
+            {
+              "t": "かし、"
+            },
+            {
+              "t": "一日",
+              "r": "いちにち"
+            },
+            {
+              "t": "でも"
+            },
+            {
+              "t": "早",
+              "r": "はや"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "戦力",
+              "r": "せんりょく"
+            },
+            {
+              "t": "になれるよう"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "いたします。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "御社の丁寧な仕事づくりと、チームワークを大切にする社風に強く魅力を感じ、志望いたしました。",
+          "私は、お客様に喜んでいただける仕事に強い関心があります。これまで学んできた日本語と真面目な姿勢を活かし、一日でも早く御社の戦力になれるよう努力いたします。"
+        ],
+        "translations": {
+          "en": [
+            "I applied because I was strongly drawn to your company's careful work quality and corporate culture that values teamwork.",
+            "I have a strong interest in {{TARGET_INDUSTRY}}. Using the Japanese I have studied and my diligent attitude, I will work hard to become a contributing member of your company as quickly as possible."
+          ],
+          "th": [
+            "ผม/ดิฉันรู้สึกประทับใจในความพิถีพิถันในการทำงานและวัฒนธรรมองค์กรที่ให้ความสำคัญกับทีมเวิร์คของบริษัทคุณ จึงตัดสินใจสมัครครับ/ค่ะ",
+            "ผม/ดิฉันมีความสนใจอย่างมากใน {{TARGET_INDUSTRY}} และจะนำภาษาญี่ปุ่นที่เรียนมาพร้อมความตั้งใจจริงมาใช้ พยายามอย่างเต็มที่เพื่อเป็นกำลังสำคัญของบริษัทคุณให้เร็วที่สุดครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "TARGET_INDUSTRY"
+      ],
+      "slot_defaults": {
+        "TARGET_INDUSTRY": [
+          {
+            "t": "お"
+          },
+          {
+            "t": "客様",
+            "r": "きゃくさま"
+          },
+          {
+            "t": "に"
+          },
+          {
+            "t": "喜",
+            "r": "よろこ"
+          },
+          {
+            "t": "んでいただける"
+          },
+          {
+            "t": "仕事",
+            "r": "しごと"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Tests genuine interest in this specific employer rather than mass-applying.",
+        "th": "ดูว่าคุณศึกษาข้อมูลของบริษัทนี้มาจริงหรือไม่ แทนที่จะสมัครหว่านไปทั่ว"
+      },
+      "key_vocab": [
+        {
+          "word": "志望する",
+          "reading": "しぼうする",
+          "meaning_en": "to apply for / aspire to",
+          "keigo": false
+        },
+        {
+          "word": "社風",
+          "reading": "しゃふう",
+          "meaning_en": "company culture",
+          "keigo": false
+        },
+        {
+          "word": "戦力",
+          "reading": "せんりょく",
+          "meaning_en": "valuable asset / workforce contributor",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "当社",
+              "r": "とうしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "求人",
+              "r": "きゅうじん"
+            },
+            {
+              "t": "やホームページで"
+            },
+            {
+              "t": "印象",
+              "r": "いんしょう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "残",
+              "r": "のこ"
+            },
+            {
+              "t": "ったことはありますか。"
+            }
+          ],
+          "plain_jp": "当社の求人やホームページで印象に残ったことはありますか。",
+          "translations": {
+            "en": "What stood out to you in our job posting or website?",
+            "th": "มีอะไรในประกาศรับสมัครงานหรือเว็บไซต์ของเราที่ทำให้คุณประทับใจไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mot_07_length_of_stay",
+      "sort_order": 7,
+      "source": "created_expansion",
+      "category": "motivation",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "での"
+          },
+          {
+            "t": "滞在予定",
+            "r": "たいざいよてい"
+          }
+        ],
+        "plain_jp": "日本での滞在予定",
+        "subtitle_en": "LENGTH OF STAY IN JAPAN"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "でどのくらい"
+          },
+          {
+            "t": "働",
+            "r": "はたら"
+          },
+          {
+            "t": "きたいですか。"
+          }
+        ],
+        "plain_jp": "日本でどのくらい働きたいですか。",
+        "translations": {
+          "en": "How long do you plan to work in Japan?",
+          "th": "คุณวางแผนจะทำงานที่ประเทศญี่ปุ่นนานแค่ไหน?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "できる"
+            },
+            {
+              "t": "限",
+              "r": "かぎ"
+            },
+            {
+              "t": "り"
+            },
+            {
+              "t": "長",
+              "r": "なが"
+            },
+            {
+              "t": "く、"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きたいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            }
+          ],
+          [
+            {
+              "t": "まずは"
+            },
+            {
+              "t": "3年",
+              "r": "さんねん"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "5年間",
+              "r": "ごねんかん"
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "でしっかり"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "覚",
+              "r": "おぼ"
+            },
+            {
+              "t": "えて"
+            },
+            {
+              "t": "結果",
+              "r": "けっか"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "出",
+              "r": "だ"
+            },
+            {
+              "t": "したいです。"
+            },
+            {
+              "t": "将来的",
+              "r": "しょうらいてき"
+            },
+            {
+              "t": "には"
+            },
+            {
+              "t": "日本語",
+              "r": "にほんご"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "専門資格",
+              "r": "せんもんしかく"
+            },
+            {
+              "t": "のレベルを"
+            },
+            {
+              "t": "上",
+              "r": "あ"
+            },
+            {
+              "t": "げ、さらに"
+            },
+            {
+              "t": "長",
+              "r": "なが"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "活躍",
+              "r": "かつやく"
+            },
+            {
+              "t": "できればと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っております。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "できる限り長く、日本で働きたいと考えております。",
+          "まずは3年から5年間、御社でしっかり仕事を覚えて結果を出したいです。将来的には日本語や専門資格のレベルを上げ、さらに長く御社で活躍できればと思っております。"
+        ],
+        "translations": {
+          "en": [
+            "I would like to work in Japan for as long as possible.",
+            "First, for the next three to five years, I want to thoroughly learn my job at your company and deliver results. In the future, I hope to raise my Japanese and professional qualification levels so that I can continue contributing to your company over the long term."
+          ],
+          "th": [
+            "ผม/ดิฉันตั้งใจอยากทำงานที่ประเทศญี่ปุ่นให้นานที่สุดเท่าที่จะทำได้ครับ/ค่ะ",
+            "ในเบื้องต้น ช่วง 3 ถึง 5 ปีแรกอยากตั้งใจเรียนรู้งานกับบริษัทคุณและสร้างผลงานให้ได้ และในอนาคตอยากยกระดับภาษาญี่ปุ่นและวุฒิความสามารถเฉพาะทาง เพื่อทำงานสร้างประโยชน์ให้บริษัทต่อไปในระยะยาวครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Reassures employers against early turnover (早期離職) given sponsorship and training costs.",
+        "th": "สร้างความมั่นใจให้นายจ้างว่าคุณจะไม่ลาออกกลางคัน เพราะบริษัทลงทุนค่าใช้จ่ายและเวลาในการรับเข้าทำงานสูง"
+      },
+      "key_vocab": [
+        {
+          "word": "できる限り",
+          "reading": "できるかぎり",
+          "meaning_en": "as much / as long as possible",
+          "keigo": false
+        },
+        {
+          "word": "結果を出す",
+          "reading": "けっかをだす",
+          "meaning_en": "to deliver results",
+          "keigo": false
+        },
+        {
+          "word": "活躍",
+          "reading": "かつやく",
+          "meaning_en": "active contribution",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "ご"
+            },
+            {
+              "t": "家族",
+              "r": "かぞく"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "くことに"
+            },
+            {
+              "t": "賛成",
+              "r": "さんせい"
+            },
+            {
+              "t": "していますか。"
+            }
+          ],
+          "plain_jp": "ご家族は日本で働くことに賛成していますか。",
+          "translations": {
+            "en": "Does your family support your decision to work in Japan?",
+            "th": "ครอบครัวของคุณเห็นด้วยกับการมาทำงานที่ญี่ปุ่นไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mot_08_japanese_study",
+      "sort_order": 8,
+      "source": "created_expansion",
+      "category": "motivation",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "日本語",
+            "r": "にほんご"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "勉強方法",
+            "r": "べんきょうほうほう"
+          }
+        ],
+        "plain_jp": "日本語の勉強方法",
+        "subtitle_en": "JAPANESE STUDY HABITS"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "日本語",
+            "r": "にほんご"
+          },
+          {
+            "t": "はどのように"
+          },
+          {
+            "t": "勉強",
+            "r": "べんきょう"
+          },
+          {
+            "t": "していますか。"
+          }
+        ],
+        "plain_jp": "日本語はどのように勉強していますか。",
+        "translations": {
+          "en": "How have you been studying Japanese?",
+          "th": "คุณเรียนภาษาญี่ปุ่นด้วยวิธีไหนอยู่?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "今",
+              "r": "いま"
+            },
+            {
+              "t": "まで"
+            },
+            {
+              "t": "約",
+              "r": "やく"
+            },
+            {
+              "slot": "STUDY_DURATION"
+            },
+            {
+              "t": "、"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "コツコツ"
+            },
+            {
+              "t": "勉強",
+              "r": "べんきょう"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "続",
+              "r": "つづ"
+            },
+            {
+              "t": "けてきました。"
+            }
+          ],
+          [
+            {
+              "t": "テキストで"
+            },
+            {
+              "t": "文法",
+              "r": "ぶんぽう"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "漢字",
+              "r": "かんじ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "覚",
+              "r": "おぼ"
+            },
+            {
+              "t": "えるだけでなく、"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "のニュースや"
+            },
+            {
+              "t": "動画",
+              "r": "どうが"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "聞",
+              "r": "き"
+            },
+            {
+              "t": "いて、"
+            },
+            {
+              "t": "発音",
+              "r": "はつおん"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "会話",
+              "r": "かいわ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "練習",
+              "r": "れんしゅう"
+            },
+            {
+              "t": "もしています。"
+            },
+            {
+              "t": "入社後",
+              "r": "にゅうしゃご"
+            },
+            {
+              "t": "も"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "勉強",
+              "r": "べんきょう"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "続",
+              "r": "つづ"
+            },
+            {
+              "t": "け、"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "使",
+              "r": "つか"
+            },
+            {
+              "t": "う"
+            },
+            {
+              "t": "言葉",
+              "r": "ことば"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "早",
+              "r": "はや"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "覚",
+              "r": "おぼ"
+            },
+            {
+              "t": "えたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "今まで約1年間、毎日コツコツ勉強を続けてきました。",
+          "テキストで文法や漢字を覚えるだけでなく、日本のニュースや動画を聞いて、発音や会話の練習もしています。入社後も毎日勉強を続け、仕事で使う言葉を早く覚えたいです。"
+        ],
+        "translations": {
+          "en": [
+            "Up to now, I have been studying steadily every day for about {{STUDY_DURATION}}.",
+            "In addition to memorizing grammar and kanji from textbooks, I listen to Japanese news and videos to practice pronunciation and conversation. Even after joining the company, I will keep studying daily to quickly learn workplace vocabulary."
+          ],
+          "th": [
+            "จนถึงตอนนี้ ผม/ดิฉันฝึกฝนภาษาญี่ปุ่นอย่างสม่ำเสมอทุกวันมาประมาณ {{STUDY_DURATION}} แล้วครับ/ค่ะ",
+            "นอกจากท่องไวยากรณ์และคันจิจากตำราแล้ว ยังฟังข่าวและวิดีโอภาษาญี่ปุ่นเพื่อฝึกการออกเสียงและบทสนทนาด้วย แม้หลังเข้าทำงานก็จะยังเรียนทุกวันเพื่อจำคำศัพท์ในที่ทำงานให้เร็วที่สุดครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "STUDY_DURATION"
+      ],
+      "slot_defaults": {
+        "STUDY_DURATION": [
+          {
+            "t": "1年間",
+            "r": "いちねんかん"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Measures self-discipline and speed of on-the-job Japanese growth.",
+        "th": "ดูวินัยในการพัฒนาตัวเอง แม้ภาษาญี่ปุ่นยังไม่คล่อง 100% แต่นายจ้างชอบคนที่ขยันเรียนสม่ำเสมอ"
+      },
+      "key_vocab": [
+        {
+          "word": "コツコツ",
+          "reading": "こつこつ",
+          "meaning_en": "steadily / patiently bit by bit",
+          "keigo": false
+        },
+        {
+          "word": "発音",
+          "reading": "はつおん",
+          "meaning_en": "pronunciation",
+          "keigo": false
+        },
+        {
+          "word": "入社後",
+          "reading": "にゅうしゃご",
+          "meaning_en": "after joining the company",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "次",
+              "r": "つぎ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "目指",
+              "r": "めざ"
+            },
+            {
+              "t": "している"
+            },
+            {
+              "t": "日本語",
+              "r": "にほんご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "資格",
+              "r": "しかく"
+            },
+            {
+              "t": "はありますか。"
+            }
+          ],
+          "plain_jp": "次に目指している日本語の資格はありますか。",
+          "translations": {
+            "en": "What Japanese qualification are you aiming for next?",
+            "th": "คุณตั้งเป้าหมายสอบวัดระดับภาษาญี่ปุ่นระดับไหนเป็นขั้นต่อไป?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp_09_past_experience",
+      "sort_order": 9,
+      "source": "created_expansion",
+      "category": "experience",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "今",
+            "r": "いま"
+          },
+          {
+            "t": "までの"
+          },
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "経験",
+            "r": "けいけん"
+          }
+        ],
+        "plain_jp": "今までの仕事・経験",
+        "subtitle_en": "PAST WORK & STUDY EXPERIENCE"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "今",
+            "r": "いま"
+          },
+          {
+            "t": "までどのような"
+          },
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "や"
+          },
+          {
+            "t": "勉強",
+            "r": "べんきょう"
+          },
+          {
+            "t": "をしてきましたか。"
+          }
+        ],
+        "plain_jp": "今までどのような仕事や勉強をしてきましたか。",
+        "translations": {
+          "en": "What kind of work or studies have you done up until now?",
+          "th": "ที่ผ่านมาคุณเคยทำงานหรือเรียนอะไรมาบ้าง?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "母国",
+              "r": "ぼこく"
+            },
+            {
+              "t": "では、"
+            },
+            {
+              "slot": "PAST_ROLE_OR_MAJOR"
+            },
+            {
+              "t": "として"
+            },
+            {
+              "slot": "PAST_DURATION"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "いていました。"
+            }
+          ],
+          [
+            {
+              "t": "主",
+              "r": "おも"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "slot": "MAIN_DUTY"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "担当",
+              "r": "たんとう"
+            },
+            {
+              "t": "していました。この"
+            },
+            {
+              "t": "経験",
+              "r": "けいけん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "通",
+              "r": "とお"
+            },
+            {
+              "t": "して、"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "ることの"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "さと、チームで"
+            },
+            {
+              "t": "協力",
+              "r": "きょうりょく"
+            },
+            {
+              "t": "して"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "進",
+              "r": "すす"
+            },
+            {
+              "t": "める"
+            },
+            {
+              "t": "力",
+              "r": "ちから"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "びました。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "母国では、飲食店の接客スタッフとして2年間働いていました。",
+          "主にお客様の案内やレジ、清掃業務を担当していました。この経験を通して、時間を守ることの大切さと、チームで協力して仕事を進める力を学びました。"
+        ],
+        "translations": {
+          "en": [
+            "In my home country, I worked as {{PAST_ROLE_OR_MAJOR}} for {{PAST_DURATION}}.",
+            "I was mainly in charge of {{MAIN_DUTY}}. Through this experience, I learned the importance of punctuality and how to move work forward collaboratively as a team."
+          ],
+          "th": [
+            "ที่บ้านเกิด ผม/ดิฉันเคยทำงานเป็น {{PAST_ROLE_OR_MAJOR}} เป็นเวลา {{PAST_DURATION}} ครับ/ค่ะ",
+            "หน้าที่หลักคือ {{MAIN_DUTY}} จากประสบการณ์นี้ทำให้ได้เรียนรู้ความสำคัญของการตรงต่อเวลา และการทำงานร่วมกันเป็นทีมให้สำเร็จลุล่วงครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "PAST_ROLE_OR_MAJOR",
+        "PAST_DURATION",
+        "MAIN_DUTY"
+      ],
+      "slot_defaults": {
+        "PAST_ROLE_OR_MAJOR": [
+          {
+            "t": "飲食店",
+            "r": "いんしょくてん"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "接客",
+            "r": "せっきゃく"
+          },
+          {
+            "t": "スタッフ"
+          }
+        ],
+        "PAST_DURATION": [
+          {
+            "t": "2年間",
+            "r": "にねんかん"
+          }
+        ],
+        "MAIN_DUTY": [
+          {
+            "t": "お"
+          },
+          {
+            "t": "客様",
+            "r": "きゃくさま"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "案内",
+            "r": "あんない"
+          },
+          {
+            "t": "やレジ、"
+          },
+          {
+            "t": "清掃業務",
+            "r": "せいそうぎょうむ"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Checks transferable work habits even if the past job was in another industry.",
+        "th": "ตรวจสอบทักษะและวินัยที่ต่อยอดได้ แม้สายงานเดิมจะต่างจากงานที่สมัครในญี่ปุ่นก็ตาม"
+      },
+      "key_vocab": [
+        {
+          "word": "母国",
+          "reading": "ぼこく",
+          "meaning_en": "home country",
+          "keigo": false
+        },
+        {
+          "word": "担当する",
+          "reading": "たんとうする",
+          "meaning_en": "to be in charge of",
+          "keigo": false
+        },
+        {
+          "word": "通して",
+          "reading": "とおして",
+          "meaning_en": "through (an experience)",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "その"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "一番",
+              "r": "いちばん"
+            },
+            {
+              "t": "大変",
+              "r": "たいへん"
+            },
+            {
+              "t": "だったことは"
+            },
+            {
+              "t": "何",
+              "r": "なん"
+            },
+            {
+              "t": "ですか。"
+            }
+          ],
+          "plain_jp": "その仕事で一番大変だったことは何ですか。",
+          "translations": {
+            "en": "What was the most challenging part of that job?",
+            "th": "ในงานนั้น อะไรคือสิ่งที่ยากหรือท้าทายที่สุด?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp_10_reason_for_leaving",
+      "sort_order": 10,
+      "source": "created_expansion",
+      "category": "experience",
+      "visa_tracks": [
+        "ssw",
+        "corporate"
+      ],
+      "jlpt_level": "N3",
+      "title": {
+        "segments": [
+          {
+            "t": "前職",
+            "r": "ぜんしょく"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "退職理由",
+            "r": "たいしょくりゆう"
+          }
+        ],
+        "plain_jp": "前職の退職理由",
+        "subtitle_en": "REASON FOR LEAVING PREVIOUS JOB"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "前",
+            "r": "まえ"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "会社",
+            "r": "かいしゃ"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "辞",
+            "r": "や"
+          },
+          {
+            "t": "めた"
+          },
+          {
+            "t": "理由",
+            "r": "りゆう"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "何",
+            "r": "なん"
+          },
+          {
+            "t": "ですか。"
+          }
+        ],
+        "plain_jp": "前の会社を辞めた理由は何ですか。",
+        "translations": {
+          "en": "Why did you leave your previous company?",
+          "th": "เหตุผลที่ออกจากบริษัทเดิมคืออะไร?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "前職",
+              "r": "ぜんしょく"
+            },
+            {
+              "t": "では"
+            },
+            {
+              "t": "多",
+              "r": "おお"
+            },
+            {
+              "t": "くのことを"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "ばせていただき、"
+            },
+            {
+              "t": "大変",
+              "r": "たいへん"
+            },
+            {
+              "t": "感謝",
+              "r": "かんしゃ"
+            },
+            {
+              "t": "しております。"
+            }
+          ],
+          [
+            {
+              "t": "しかし、より"
+            },
+            {
+              "t": "高",
+              "r": "たか"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "技術",
+              "r": "ぎじゅつ"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "専門的",
+              "r": "せんもんてき"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "挑戦",
+              "r": "ちょうせん"
+            },
+            {
+              "t": "し、"
+            },
+            {
+              "t": "自分自身",
+              "r": "じぶんじしん"
+            },
+            {
+              "t": "をさらに"
+            },
+            {
+              "t": "成長",
+              "r": "せいちょう"
+            },
+            {
+              "t": "させたいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "え、"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "くことを"
+            },
+            {
+              "t": "決意",
+              "r": "けつい"
+            },
+            {
+              "t": "いたしました。"
+            },
+            {
+              "t": "前職",
+              "r": "ぜんしょく"
+            },
+            {
+              "t": "での"
+            },
+            {
+              "t": "経験",
+              "r": "けいけん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "活",
+              "r": "い"
+            },
+            {
+              "t": "かし、"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "長",
+              "r": "なが"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "貢献",
+              "r": "こうけん"
+            },
+            {
+              "t": "したいと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っております。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "前職では多くのことを学ばせていただき、大変感謝しております。",
+          "しかし、より高い技術や専門的な仕事に挑戦し、自分自身をさらに成長させたいと考え、日本で働くことを決意いたしました。前職での経験を活かし、御社で長く貢献したいと思っております。"
+        ],
+        "translations": {
+          "en": [
+            "I am deeply grateful for the many things I was able to learn at my previous job.",
+            "However, I wanted to challenge myself with higher-level skills and more specialized work to grow further, so I decided to work in Japan. I hope to leverage my previous experience and contribute to your company for a long time."
+          ],
+          "th": [
+            "ผม/ดิฉันรู้สึกขอบคุณมากที่ได้เรียนรู้หลายสิ่งหลายอย่างจากที่ทำงานเดิมครับ/ค่ะ",
+            "อย่างไรก็ตาม ผม/ดิฉันอยากท้าทายตัวเองด้วยทักษะและงานเฉพาะทางที่สูงขึ้นเพื่อพัฒนาตัวเองต่อไป จึงตัดสินใจมาทำงานที่ญี่ปุ่น และอยากนำประสบการณ์เดิมมาสร้างประโยชน์ให้บริษัทคุณในระยะยาวครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Trap check: never badmouth a former employer. Frame leaving positively with gratitude and career growth.",
+        "th": "คำถามดัก! ห้ามตำหนิบริษัทเก่าหรือหัวหน้าเก่าเด็ดขาด ให้เล่าในเชิงบวก แสดงความขอบคุณ และมุ่งเป้าการเติบโต"
+      },
+      "key_vocab": [
+        {
+          "word": "前職",
+          "reading": "ぜんしょく",
+          "meaning_en": "previous job",
+          "keigo": false
+        },
+        {
+          "word": "感謝しております",
+          "reading": "かんしゃしております",
+          "meaning_en": "I am deeply grateful",
+          "keigo": true
+        },
+        {
+          "word": "挑戦",
+          "reading": "ちょうせん",
+          "meaning_en": "challenge",
+          "keigo": false
+        },
+        {
+          "word": "決意する",
+          "reading": "けついする",
+          "meaning_en": "to resolve / decide firmly",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "前",
+              "r": "まえ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "職場",
+              "r": "しょくば"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "き"
+            },
+            {
+              "t": "方",
+              "r": "かた"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "違",
+              "r": "ちが"
+            },
+            {
+              "t": "いについてどう"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "いますか。"
+            }
+          ],
+          "plain_jp": "前の職場の働き方と日本の違いについてどう思いますか。",
+          "translations": {
+            "en": "What do you think about differences in work style between your previous workplace and Japan?",
+            "th": "คุณคิดอย่างไรกับความแตกต่างด้านการทำงานระหว่างที่เดิมกับญี่ปุ่น?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "exp_11_work_values",
+      "sort_order": 11,
+      "source": "created_expansion",
+      "category": "work_style",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "大切",
+            "r": "たいせつ"
+          },
+          {
+            "t": "にしていること"
+          }
+        ],
+        "plain_jp": "仕事で大切にしていること",
+        "subtitle_en": "CORE WORK VALUES"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "をする"
+          },
+          {
+            "t": "上",
+            "r": "うえ"
+          },
+          {
+            "t": "で、"
+          },
+          {
+            "t": "一番",
+            "r": "いちばん"
+          },
+          {
+            "t": "大切",
+            "r": "たいせつ"
+          },
+          {
+            "t": "にしていることは"
+          },
+          {
+            "t": "何",
+            "r": "なん"
+          },
+          {
+            "t": "ですか。"
+          }
+        ],
+        "plain_jp": "仕事をする上で、一番大切にしていることは何ですか。",
+        "translations": {
+          "en": "What do you value most when doing your job?",
+          "th": "ในการทำงาน สิ่งที่คุณให้ความสำคัญมากที่สุดคืออะไร?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "一番",
+              "r": "いちばん"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "にしていることは、「"
+            },
+            {
+              "t": "誠実",
+              "r": "せいじつ"
+            },
+            {
+              "t": "さ」と「"
+            },
+            {
+              "t": "確認",
+              "r": "かくにん"
+            },
+            {
+              "t": "」です。"
+            }
+          ],
+          [
+            {
+              "t": "決",
+              "r": "き"
+            },
+            {
+              "t": "められた"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "やルールを"
+            },
+            {
+              "t": "必",
+              "r": "かなら"
+            },
+            {
+              "t": "ず"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、どんな"
+            },
+            {
+              "t": "小",
+              "r": "ちい"
+            },
+            {
+              "t": "さな"
+            },
+            {
+              "t": "作業",
+              "r": "さぎょう"
+            },
+            {
+              "t": "でも"
+            },
+            {
+              "t": "丁寧",
+              "r": "ていねい"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "確認",
+              "r": "かくにん"
+            },
+            {
+              "t": "することを"
+            },
+            {
+              "t": "心",
+              "r": "こころ"
+            },
+            {
+              "t": "がけています。また、"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "方",
+              "r": "かた"
+            },
+            {
+              "t": "への"
+            },
+            {
+              "t": "挨拶",
+              "r": "あいさつ"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "感謝",
+              "r": "かんしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "気持",
+              "r": "きも"
+            },
+            {
+              "t": "ちを"
+            },
+            {
+              "t": "忘",
+              "r": "わす"
+            },
+            {
+              "t": "れずに"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "きたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "私が仕事で一番大切にしていることは、「誠実さ」と「確認」です。",
+          "決められた時間やルールを必ず守り、どんな小さな作業でも丁寧に確認することを心がけています。また、周りの方への挨拶と感謝の気持ちを忘れずに働きたいです。"
+        ],
+        "translations": {
+          "en": [
+            "What I value most in my work are 'sincerity' and 'careful verification.'",
+            "I make sure to strictly follow set schedules and rules, and I try to double-check even the smallest tasks carefully. I also want to work without ever forgetting greetings and gratitude toward those around me."
+          ],
+          "th": [
+            "สิ่งที่ผม/ดิฉันให้ความสำคัญที่สุดในการทำงานคือ 'ความซื่อสัตย์จริงใจ' และ 'การตรวจสอบให้รอบคอบ' ครับ/ค่ะ",
+            "จะรักษากฎและเวลาที่กำหนดอย่างเคร่งครัด และตรวจสอบแม้งานเล็กน้อยอย่างละเอียดรอบคอบ รวมถึงไม่ลืมการทักทายและคำขอบคุณต่อคนรอบข้างครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Verifies alignment with core Japanese workplace discipline: punctuality, double-checking, and daily greetings.",
+        "th": "ดูความสอดคล้องกับค่านิยมหลักของที่ทำงานญี่ปุ่น: การทักทาย (挨拶), กฎระเบียบ, และความละเอียดรอบคอบ"
+      },
+      "key_vocab": [
+        {
+          "word": "誠実さ",
+          "reading": "せいじつさ",
+          "meaning_en": "sincerity / honesty",
+          "keigo": false
+        },
+        {
+          "word": "作業",
+          "reading": "さぎょう",
+          "meaning_en": "task / operation",
+          "keigo": false
+        },
+        {
+          "word": "心がける",
+          "reading": "こころがける",
+          "meaning_en": "to keep in mind / make an effort to",
+          "keigo": false
+        },
+        {
+          "word": "挨拶",
+          "reading": "あいさつ",
+          "meaning_en": "greeting",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "るために"
+            },
+            {
+              "t": "普段",
+              "r": "ふだん"
+            },
+            {
+              "t": "気",
+              "r": "き"
+            },
+            {
+              "t": "をつけていることはありますか。"
+            }
+          ],
+          "plain_jp": "時間を守るために普段気をつけていることはありますか。",
+          "translations": {
+            "en": "What do you normally do to make sure you are always punctual?",
+            "th": "ปกติคุณมีวิธีดูแลตัวเองยังไงเพื่อให้ตรงต่อเวลาเสมอ?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work_12_hou_ren_so",
+      "sort_order": 12,
+      "source": "created_expansion",
+      "category": "work_style",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "分",
+            "r": "わ"
+          },
+          {
+            "t": "からないことがある"
+          },
+          {
+            "t": "時",
+            "r": "とき"
+          },
+          {
+            "t": "（"
+          },
+          {
+            "t": "報連相",
+            "r": "ほうれんそう"
+          },
+          {
+            "t": "）"
+          }
+        ],
+        "plain_jp": "分からないことがある時（報連相）",
+        "subtitle_en": "HANDLING UNCERTAINTY & HOU-REN-SO"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "分",
+            "r": "わ"
+          },
+          {
+            "t": "からないことがある"
+          },
+          {
+            "t": "時",
+            "r": "とき"
+          },
+          {
+            "t": "、どうしますか。"
+          }
+        ],
+        "plain_jp": "仕事で分からないことがある時、どうしますか。",
+        "translations": {
+          "en": "What do you do when there is something you don't understand at work?",
+          "th": "เวลาทำงานแล้วมีเรื่องที่ไม่เข้าใจ คุณจะทำอย่างไร?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "分",
+              "r": "わ"
+            },
+            {
+              "t": "からないことがあったら、"
+            },
+            {
+              "t": "自分",
+              "r": "じぶん"
+            },
+            {
+              "t": "だけで"
+            },
+            {
+              "t": "判断",
+              "r": "はんだん"
+            },
+            {
+              "t": "せず、すぐに"
+            },
+            {
+              "t": "先輩",
+              "r": "せんぱい"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "上司",
+              "r": "じょうし"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "質問",
+              "r": "しつもん"
+            },
+            {
+              "t": "・"
+            },
+            {
+              "t": "相談",
+              "r": "そうだん"
+            },
+            {
+              "t": "します。"
+            }
+          ],
+          [
+            {
+              "t": "教",
+              "r": "おし"
+            },
+            {
+              "t": "えていただいたことは"
+            },
+            {
+              "t": "必",
+              "r": "かなら"
+            },
+            {
+              "t": "ずメモを"
+            },
+            {
+              "t": "取",
+              "r": "と"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "同",
+              "r": "おな"
+            },
+            {
+              "t": "じ"
+            },
+            {
+              "t": "質問",
+              "r": "しつもん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "繰",
+              "r": "く"
+            },
+            {
+              "t": "り"
+            },
+            {
+              "t": "返",
+              "r": "かえ"
+            },
+            {
+              "t": "さないように"
+            },
+            {
+              "t": "気",
+              "r": "き"
+            },
+            {
+              "t": "をつけます。"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "職場",
+              "r": "しょくば"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "な「"
+            },
+            {
+              "t": "報連相",
+              "r": "ほうれんそう"
+            },
+            {
+              "t": "」をしっかり"
+            },
+            {
+              "t": "実践",
+              "r": "じっせん"
+            },
+            {
+              "t": "したいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "分からないことがあったら、自分だけで判断せず、すぐに先輩や上司に質問・相談します。",
+          "教えていただいたことは必ずメモを取り、同じ質問を繰り返さないように気をつけます。日本の職場で大切な「報連相」をしっかり実践したいです。"
+        ],
+        "translations": {
+          "en": [
+            "When I don't understand something, I will not guess on my own; I will promptly ask and consult my senior colleagues or supervisor.",
+            "I will always take notes on what I am taught so that I don't repeat the same question. I want to reliably practice 'Hou-Ren-So' (reporting, contacting, consulting), which is essential in Japanese workplaces."
+          ],
+          "th": [
+            "หากมีเรื่องที่ไม่เข้าใจ ผม/ดิฉันจะไม่ตัดสินใจเอง แต่จะรีบสอบถามและปรึกษารุ่นพี่หรือหัวหน้างานทันทีครับ/ค่ะ",
+            "สิ่งที่ได้รับคำแนะนำจะจดบันทึกไว้เสมอเพื่อไม่ให้ถามคำถามซ้ำ และจะปฏิบัติตามหลัก 'โฮเรนโซ (รายงาน-ติดต่อ-ปรึกษา)' ที่สำคัญในที่ทำงานญี่ปุ่นอย่างเคร่งครัดครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Reassures managers you won't nod 'yes' when confused. Mentioning taking notes (メモを取る) and 報連相 scores major points!",
+        "th": "คลายความกังวลเรื่องพนักงานต่างชาติชอบตอบว่า 'เข้าใจแล้ว' ทั้งที่ไม่เข้าใจ การพูดถึงการจดโน้ตและ 報連相 ได้คะแนนบวกสูงมาก!"
+      },
+      "key_vocab": [
+        {
+          "word": "判断する",
+          "reading": "はんだんする",
+          "meaning_en": "to judge / decide on one's own",
+          "keigo": false
+        },
+        {
+          "word": "上司",
+          "reading": "じょうし",
+          "meaning_en": "supervisor / boss",
+          "keigo": false
+        },
+        {
+          "word": "報連相",
+          "reading": "ほうれんそう",
+          "meaning_en": "Report, Contact, Consult (Japanese business rule)",
+          "keigo": false
+        },
+        {
+          "word": "実践",
+          "reading": "じっせん",
+          "meaning_en": "putting into practice",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "先輩",
+              "r": "せんぱい"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "忙",
+              "r": "いそが"
+            },
+            {
+              "t": "しそうな"
+            },
+            {
+              "t": "時",
+              "r": "とき"
+            },
+            {
+              "t": "は、どう"
+            },
+            {
+              "t": "声",
+              "r": "こえ"
+            },
+            {
+              "t": "をかけますか。"
+            }
+          ],
+          "plain_jp": "先輩が忙しそうな時は、どう声をかけますか。",
+          "translations": {
+            "en": "How would you approach a senior colleague if they look busy?",
+            "th": "ถ้ารุ่นพี่กำลังยุ่งอยู่ คุณจะเข้าไปถามอย่างไร?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work_13_handling_mistakes",
+      "sort_order": 13,
+      "source": "created_expansion",
+      "category": "work_style",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "ミスをしてしまった"
+          },
+          {
+            "t": "時",
+            "r": "とき"
+          }
+        ],
+        "plain_jp": "ミスをしてしまった時",
+        "subtitle_en": "HANDLING MISTAKES AT WORK"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "でミスをしてしまったら、どう"
+          },
+          {
+            "t": "対応",
+            "r": "たいおう"
+          },
+          {
+            "t": "しますか。"
+          }
+        ],
+        "plain_jp": "仕事でミスをしてしまったら、どう対応しますか。",
+        "translations": {
+          "en": "How would you respond if you made a mistake at work?",
+          "th": "หากทำงานผิดพลาด คุณจะรับมืออย่างไร?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "もしミスをしてしまったら、"
+            },
+            {
+              "t": "隠",
+              "r": "かく"
+            },
+            {
+              "t": "さずにすぐ"
+            },
+            {
+              "t": "上司",
+              "r": "じょうし"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "報告",
+              "r": "ほうこく"
+            },
+            {
+              "t": "し、"
+            },
+            {
+              "t": "誠意",
+              "r": "せいい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "持",
+              "r": "も"
+            },
+            {
+              "t": "ってお"
+            },
+            {
+              "t": "詫",
+              "r": "わ"
+            },
+            {
+              "t": "びします。"
+            }
+          ],
+          [
+            {
+              "t": "その"
+            },
+            {
+              "t": "上",
+              "r": "うえ"
+            },
+            {
+              "t": "で、"
+            },
+            {
+              "t": "指示",
+              "r": "しじ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "受",
+              "r": "う"
+            },
+            {
+              "t": "けて"
+            },
+            {
+              "t": "早急",
+              "r": "そうきゅう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "修正",
+              "r": "しゅうせい"
+            },
+            {
+              "t": "し、なぜミスが"
+            },
+            {
+              "t": "起",
+              "r": "お"
+            },
+            {
+              "t": "きたのか"
+            },
+            {
+              "t": "原因",
+              "r": "げんいん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えます。チェックリストやメモを"
+            },
+            {
+              "t": "活用",
+              "r": "かつよう"
+            },
+            {
+              "t": "し、"
+            },
+            {
+              "t": "同",
+              "r": "おな"
+            },
+            {
+              "t": "じミスを"
+            },
+            {
+              "t": "二度",
+              "r": "にど"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "起",
+              "r": "お"
+            },
+            {
+              "t": "こさないよう"
+            },
+            {
+              "t": "再発防止",
+              "r": "さいはつぼうし"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "努",
+              "r": "つと"
+            },
+            {
+              "t": "めます。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "もしミスをしてしまったら、隠さずにすぐ上司に報告し、誠意を持ってお詫びします。",
+          "その上で、指示を受けて早急に修正し、なぜミスが起きたのか原因を考えます。チェックリストやメモを活用し、同じミスを二度と起こさないよう再発防止に努めます。"
+        ],
+        "translations": {
+          "en": [
+            "If I make a mistake, I will not hide it—I will report it to my supervisor immediately and apologize sincerely.",
+            "After that, I will follow instructions to fix it promptly and analyze the root cause of why it happened. I will use checklists and notes to prevent the same mistake from ever happening again."
+          ],
+          "th": [
+            "หากเกิดข้อผิดพลาด ผม/ดิฉันจะไม่ปิดบัง แต่จะรีบรายงานหัวหน้างานทันทีและขอโทษด้วยความจริงใจครับ/ค่ะ",
+            "จากนั้นจะรีบแก้ไขตามคำแนะนำ วิเคราะห์หาสาเหตุว่าเกิดจากอะไร และใช้เช็กลิสต์หรือโน้ตเพื่อป้องกันไม่ให้เกิดความผิดพลาดซ้ำสองอีกครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Tests honesty and accountability. In Japan, hiding an error is far worse than making one.",
+        "th": "ทดสอบความซื่อสัตย์และความรับผิดชอบ ในญี่ปุ่นการปิดบังความผิดร้ายแรงกว่าการทำผิดหลายเท่า"
+      },
+      "key_vocab": [
+        {
+          "word": "隠さずに",
+          "reading": "かくさずに",
+          "meaning_en": "without hiding",
+          "keigo": false
+        },
+        {
+          "word": "お詫びする",
+          "reading": "おわびする",
+          "meaning_en": "to apologize sincerely (humble)",
+          "keigo": true
+        },
+        {
+          "word": "原因",
+          "reading": "げんいん",
+          "meaning_en": "cause",
+          "keigo": false
+        },
+        {
+          "word": "再発防止",
+          "reading": "さいはつぼうし",
+          "meaning_en": "prevention of recurrence",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "これまで"
+            },
+            {
+              "t": "失敗",
+              "r": "しっぱい"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "んだ"
+            },
+            {
+              "t": "経験",
+              "r": "けいけん"
+            },
+            {
+              "t": "はありますか。"
+            }
+          ],
+          "plain_jp": "これまで失敗から学んだ経験はありますか。",
+          "translations": {
+            "en": "Can you share an experience where you learned from a past mistake?",
+            "th": "คุณเคยมีประสบการณ์ที่เรียนรู้จากความผิดพลาดในอดีตไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work_14_teamwork",
+      "sort_order": 14,
+      "source": "created_expansion",
+      "category": "work_style",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "職場",
+            "r": "しょくば"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "人間関係",
+            "r": "にんげんかんけい"
+          }
+        ],
+        "plain_jp": "職場の人間関係",
+        "subtitle_en": "TEAMWORK & WORKPLACE RELATIONSHIPS"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "職場",
+            "r": "しょくば"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "人",
+            "r": "ひと"
+          },
+          {
+            "t": "と"
+          },
+          {
+            "t": "良",
+            "r": "よ"
+          },
+          {
+            "t": "い"
+          },
+          {
+            "t": "人間関係",
+            "r": "にんげんかんけい"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "作",
+            "r": "つく"
+          },
+          {
+            "t": "るために、"
+          },
+          {
+            "t": "何",
+            "r": "なに"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "心",
+            "r": "こころ"
+          },
+          {
+            "t": "がけていますか。"
+          }
+        ],
+        "plain_jp": "職場の人と良い人間関係を作るために、何を心がけていますか。",
+        "translations": {
+          "en": "What do you keep in mind to build good relationships with people at work?",
+          "th": "คุณใส่ใจเรื่องอะไรบ้างเพื่อสร้างความสัมพันธ์ที่ดีกับเพื่อนร่วมงาน?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "まず、"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "笑顔",
+              "r": "えがお"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "明",
+              "r": "あか"
+            },
+            {
+              "t": "るく"
+            },
+            {
+              "t": "挨拶",
+              "r": "あいさつ"
+            },
+            {
+              "t": "をすることを"
+            },
+            {
+              "t": "大切",
+              "r": "たいせつ"
+            },
+            {
+              "t": "にしています。"
+            }
+          ],
+          [
+            {
+              "t": "また、"
+            },
+            {
+              "t": "相手",
+              "r": "あいて"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "話",
+              "r": "はなし"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "最後",
+              "r": "さいご"
+            },
+            {
+              "t": "までしっかり"
+            },
+            {
+              "t": "聞",
+              "r": "き"
+            },
+            {
+              "t": "き、"
+            },
+            {
+              "t": "感謝",
+              "r": "かんしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "言葉",
+              "r": "ことば"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "素直",
+              "r": "すなお"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "伝",
+              "r": "つた"
+            },
+            {
+              "t": "えるようにしています。"
+            },
+            {
+              "t": "困",
+              "r": "こま"
+            },
+            {
+              "t": "っている"
+            },
+            {
+              "t": "仲間",
+              "r": "なかま"
+            },
+            {
+              "t": "がいたら、"
+            },
+            {
+              "t": "自分",
+              "r": "じぶん"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "声",
+              "r": "こえ"
+            },
+            {
+              "t": "をかけて"
+            },
+            {
+              "t": "助",
+              "r": "たす"
+            },
+            {
+              "t": "け"
+            },
+            {
+              "t": "合",
+              "r": "あ"
+            },
+            {
+              "t": "える"
+            },
+            {
+              "t": "関係",
+              "r": "かんけい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "作",
+              "r": "つく"
+            },
+            {
+              "t": "りたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "まず、毎日笑顔で明るく挨拶をすることを大切にしています。",
+          "また、相手の話を最後までしっかり聞き、感謝の言葉を素直に伝えるようにしています。困っている仲間がいたら、自分から声をかけて助け合える関係を作りたいです。"
+        ],
+        "translations": {
+          "en": [
+            "First, I make it a priority to greet everyone warmly with a smile every day.",
+            "I also listen carefully to others until they finish speaking and express words of gratitude sincerely. If a colleague is struggling, I want to take the initiative to speak up and build a relationship where we help one another."
+          ],
+          "th": [
+            "อันดับแรก ผม/ดิฉันให้ความสำคัญกับการทักทายทุกคนอย่างสดใสพร้อมรอยยิ้มทุกวันครับ/ค่ะ",
+            "นอกจากนี้จะตั้งใจฟังอีกฝ่ายจนจบและกล่าวคำขอบคุณอย่างจริงใจ หากมีเพื่อนร่วมงานที่กำลังลำบากก็จะกล้าเข้าไปทักและช่วยเหลือซึ่งกันและกันครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Evaluates cooperativeness (協調性) and ability to maintain harmony in a Japanese team.",
+        "th": "วัดความเป็นทีมเวิร์ค (協調性) และความสามารถในการทำงานร่วมกับผู้อื่นอย่างราบรื่น"
+      },
+      "key_vocab": [
+        {
+          "word": "人間関係",
+          "reading": "にんげんかんけい",
+          "meaning_en": "interpersonal relationships",
+          "keigo": false
+        },
+        {
+          "word": "素直に",
+          "reading": "すなおに",
+          "meaning_en": "honestly / sincerely",
+          "keigo": false
+        },
+        {
+          "word": "声をかける",
+          "reading": "こえをかける",
+          "meaning_en": "to reach out / speak up to someone",
+          "keigo": false
+        },
+        {
+          "word": "助け合う",
+          "reading": "たすけあう",
+          "meaning_en": "to help each other",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "意見",
+              "r": "いけん"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "違",
+              "r": "ちが"
+            },
+            {
+              "t": "う"
+            },
+            {
+              "t": "人",
+              "r": "ひと"
+            },
+            {
+              "t": "とは、どのように"
+            },
+            {
+              "t": "話",
+              "r": "はな"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "合",
+              "r": "あ"
+            },
+            {
+              "t": "いますか。"
+            }
+          ],
+          "plain_jp": "意見が違う人とは、どのように話し合いますか。",
+          "translations": {
+            "en": "How do you talk things through with someone who has a different opinion?",
+            "th": "หากมีความเห็นไม่ตรงกับเพื่อนร่วมงาน คุณจะพูดคุยกันอย่างไร?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "work_15_living_in_japan",
+      "sort_order": 15,
+      "source": "created_expansion",
+      "category": "work_style",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "生活",
+            "r": "せいかつ"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "文化",
+            "r": "ぶんか"
+          },
+          {
+            "t": "への"
+          },
+          {
+            "t": "不安",
+            "r": "ふあん"
+          }
+        ],
+        "plain_jp": "日本の生活・文化への不安",
+        "subtitle_en": "ADAPTING TO LIFE IN JAPAN"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "日本",
+            "r": "にほん"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "生活",
+            "r": "せいかつ"
+          },
+          {
+            "t": "や"
+          },
+          {
+            "t": "文化",
+            "r": "ぶんか"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "違",
+            "r": "ちが"
+          },
+          {
+            "t": "いで、"
+          },
+          {
+            "t": "不安",
+            "r": "ふあん"
+          },
+          {
+            "t": "なことはありますか。"
+          }
+        ],
+        "plain_jp": "日本の生活や文化の違いで、不安なことはありますか。",
+        "translations": {
+          "en": "Do you have any concerns about living in Japan or cultural differences?",
+          "th": "คุณมีความกังวลเรื่องการใช้ชีวิตในญี่ปุ่นหรือความแตกต่างทางวัฒนธรรมไหม?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "初",
+              "r": "はじ"
+            },
+            {
+              "t": "めての"
+            },
+            {
+              "t": "生活",
+              "r": "せいかつ"
+            },
+            {
+              "t": "なので、"
+            },
+            {
+              "t": "少",
+              "r": "すこ"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "緊張",
+              "r": "きんちょう"
+            },
+            {
+              "t": "はありますが、"
+            },
+            {
+              "t": "大",
+              "r": "おお"
+            },
+            {
+              "t": "きな"
+            },
+            {
+              "t": "不安",
+              "r": "ふあん"
+            },
+            {
+              "t": "はありません。"
+            }
+          ],
+          [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "のゴミの"
+            },
+            {
+              "t": "分別",
+              "r": "ぶんべつ"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "生活",
+              "r": "せいかつ"
+            },
+            {
+              "t": "マナーについては、"
+            },
+            {
+              "t": "事前",
+              "r": "じぜん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "調",
+              "r": "しら"
+            },
+            {
+              "t": "べて"
+            },
+            {
+              "t": "勉強",
+              "r": "べんきょう"
+            },
+            {
+              "t": "しています。"
+            },
+            {
+              "t": "分",
+              "r": "わ"
+            },
+            {
+              "t": "からないことがあれば"
+            },
+            {
+              "t": "周",
+              "r": "まわ"
+            },
+            {
+              "t": "りの"
+            },
+            {
+              "t": "方",
+              "r": "かた"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "教",
+              "r": "おし"
+            },
+            {
+              "t": "えていただきながら、"
+            },
+            {
+              "t": "早",
+              "r": "はや"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "生活",
+              "r": "せいかつ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "慣",
+              "r": "な"
+            },
+            {
+              "t": "れたいと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っております。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "初めての生活なので、少し緊張はありますが、大きな不安はありません。",
+          "日本のゴミの分別や生活マナーについては、事前に調べて勉強しています。分からないことがあれば周りの方に教えていただきながら、早く日本の生活に慣れたいと思っております。"
+        ],
+        "translations": {
+          "en": [
+            "Since it will be a new life, I feel a little nervous, but I have no major worries.",
+            "I have already been researching and studying Japanese trash sorting and daily life etiquette in advance. If there is anything I don't know, I will ask people around me and adapt quickly to life in Japan."
+          ],
+          "th": [
+            "เนื่องจากเป็นการใช้ชีวิตครั้งแรกจึงรู้สึกตื่นเต้นเล็กน้อย แต่ไม่มีความกังวลใหญ่ครับ/ค่ะ",
+            "ผม/ดิฉันได้ศึกษาเรื่องการแยกขยะและมารยาทการใช้ชีวิตในญี่ปุ่นล่วงหน้าไว้แล้ว หากมีเรื่องไม่รู้ก็จะขอคำแนะนำจากคนรอบข้างเพื่อปรับตัวให้เข้ากับชีวิตในญี่ปุ่นโดยเร็วครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Checks resilience against culture shock and respect for Japanese community rules like trash sorting.",
+        "th": "ดูความพร้อมทางใจและการเคารพกฎสังคมญี่ปุ่น (การพูดถึงการแยกขยะแสดงให้เห็นว่าหาข้อมูลมาจริง!)"
+      },
+      "key_vocab": [
+        {
+          "word": "緊張",
+          "reading": "きんちょう",
+          "meaning_en": "nervousness",
+          "keigo": false
+        },
+        {
+          "word": "不安",
+          "reading": "ふあん",
+          "meaning_en": "anxiety / worry",
+          "keigo": false
+        },
+        {
+          "word": "ゴミの分別",
+          "reading": "ごみのぶんべつ",
+          "meaning_en": "garbage sorting",
+          "keigo": false
+        },
+        {
+          "word": "事前に",
+          "reading": "じぜんに",
+          "meaning_en": "in advance",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "日本食",
+              "r": "にほんしょく"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "冬",
+              "r": "ふゆ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "寒",
+              "r": "さむ"
+            },
+            {
+              "t": "さは"
+            },
+            {
+              "t": "大丈夫",
+              "r": "だいじょうぶ"
+            },
+            {
+              "t": "ですか。"
+            }
+          ],
+          "plain_jp": "日本食や日本の冬の寒さは大丈夫ですか。",
+          "translations": {
+            "en": "Are you okay with Japanese food and Japan's cold winters?",
+            "th": "เรื่องอาหารญี่ปุ่นและอากาศหนาวในฤดูหนาวของญี่ปุ่นไหวไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prac_16_overtime_shifts",
+      "sort_order": 16,
+      "source": "created_expansion",
+      "category": "practical",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "baito"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "残業",
+            "r": "ざんぎょう"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "休日出勤",
+            "r": "きゅうじつしゅっきん"
+          },
+          {
+            "t": "・シフト"
+          }
+        ],
+        "plain_jp": "残業・休日出勤・シフト",
+        "subtitle_en": "OVERTIME & SHIFT FLEXIBILITY"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "残業",
+            "r": "ざんぎょう"
+          },
+          {
+            "t": "やシフト"
+          },
+          {
+            "t": "勤務",
+            "r": "きんむ"
+          },
+          {
+            "t": "、"
+          },
+          {
+            "t": "休日出勤",
+            "r": "きゅうじつしゅっきん"
+          },
+          {
+            "t": "は"
+          },
+          {
+            "t": "大丈夫",
+            "r": "だいじょうぶ"
+          },
+          {
+            "t": "ですか。"
+          }
+        ],
+        "plain_jp": "残業やシフト勤務、休日出勤は大丈夫ですか。",
+        "translations": {
+          "en": "Are you okay with overtime, shift work, or working on weekends/holidays?",
+          "th": "เรื่องโอที การทำงานเป็นกะ หรือการทำงานในวันหยุด สะดวกไหม?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "はい、"
+            },
+            {
+              "t": "大丈夫",
+              "r": "だいじょうぶ"
+            },
+            {
+              "t": "です。"
+            }
+          ],
+          [
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "状況",
+              "r": "じょうきょう"
+            },
+            {
+              "t": "やシフトに"
+            },
+            {
+              "t": "合",
+              "r": "あ"
+            },
+            {
+              "t": "わせて、"
+            },
+            {
+              "t": "柔軟",
+              "r": "じゅうなん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "対応",
+              "r": "たいおう"
+            },
+            {
+              "t": "できます。"
+            },
+            {
+              "t": "普段",
+              "r": "ふだん"
+            },
+            {
+              "t": "から"
+            },
+            {
+              "t": "規則正",
+              "r": "きそくただ"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "生活",
+              "r": "せいかつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "心",
+              "r": "こころ"
+            },
+            {
+              "t": "がけ、いつでも"
+            },
+            {
+              "t": "万全",
+              "r": "ばんぜん"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "体調",
+              "r": "たいちょう"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "働",
+              "r": "はたら"
+            },
+            {
+              "t": "けるように"
+            },
+            {
+              "t": "準備",
+              "r": "じゅんび"
+            },
+            {
+              "t": "いたします。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "はい、大丈夫です。",
+          "仕事の状況やシフトに合わせて、柔軟に対応できます。普段から規則正しい生活を心がけ、いつでも万全な体調で働けるように準備いたします。"
+        ],
+        "translations": {
+          "en": [
+            "Yes, that is completely fine.",
+            "I can respond flexibly according to work conditions and shift schedules. I maintain a regular daily routine so that I am always prepared to work in top physical condition."
+          ],
+          "th": [
+            "ครับ/ค่ะ สะดวกไม่มีปัญหาครับ/ค่ะ",
+            "ผม/ดิฉันสามารถปรับตัวได้อย่างยืดหยุ่นตามสถานการณ์งานและตารางกะ โดยปกติจะดูแลกิจวัตรประจำวันให้เป็นเวลาเพื่อเตรียมร่างกายให้พร้อมทำงานเต็มที่เสมอครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Standard operational screening in caregiving, hospitality, logistics, and manufacturing.",
+        "th": "คำถามคัดกรองมาตรฐานในสายงานบริบาล ร้านอาหาร โรงแรม โลจิสติกส์ และโรงงาน"
+      },
+      "key_vocab": [
+        {
+          "word": "残業",
+          "reading": "ざんぎょう",
+          "meaning_en": "overtime work",
+          "keigo": false
+        },
+        {
+          "word": "シフト勤務",
+          "reading": "しふときんむ",
+          "meaning_en": "shift work",
+          "keigo": false
+        },
+        {
+          "word": "柔軟に",
+          "reading": "じゅうなんに",
+          "meaning_en": "flexibly",
+          "keigo": false
+        },
+        {
+          "word": "体調",
+          "reading": "たいちょう",
+          "meaning_en": "physical condition",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "夜勤",
+              "r": "やきん"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "早朝",
+              "r": "そうちょう"
+            },
+            {
+              "t": "のシフトにも"
+            },
+            {
+              "t": "対応",
+              "r": "たいおう"
+            },
+            {
+              "t": "できますか。"
+            }
+          ],
+          "plain_jp": "夜勤や早朝のシフトにも対応できますか。",
+          "translations": {
+            "en": "Can you also handle night shifts or early-morning shifts?",
+            "th": "สามารถทำงานกะดึกหรือกะเช้าตรู่ได้ด้วยไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prac_17_stamina_health",
+      "sort_order": 17,
+      "source": "created_expansion",
+      "category": "practical",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "baito"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "体力",
+            "r": "たいりょく"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "健康管理",
+            "r": "けんこうかんり"
+          }
+        ],
+        "plain_jp": "体力・健康管理",
+        "subtitle_en": "STAMINA & HEALTH MANAGEMENT"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "体力",
+            "r": "たいりょく"
+          },
+          {
+            "t": "には"
+          },
+          {
+            "t": "自信",
+            "r": "じしん"
+          },
+          {
+            "t": "がありますか。"
+          },
+          {
+            "t": "健康管理",
+            "r": "けんこうかんり"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "気",
+            "r": "き"
+          },
+          {
+            "t": "をつけていることはありますか。"
+          }
+        ],
+        "plain_jp": "体力には自信がありますか。健康管理で気をつけていることはありますか。",
+        "translations": {
+          "en": "Are you confident in your physical stamina? What do you do to manage your health?",
+          "th": "คุณมั่นใจในความแข็งแรงของร่างกายไหม? ดูแลสุขภาพอย่างไรบ้าง?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "はい、"
+            },
+            {
+              "t": "体力",
+              "r": "たいりょく"
+            },
+            {
+              "t": "には"
+            },
+            {
+              "t": "自信",
+              "r": "じしん"
+            },
+            {
+              "t": "があります。これまで"
+            },
+            {
+              "t": "大",
+              "r": "おお"
+            },
+            {
+              "t": "きな"
+            },
+            {
+              "t": "病気",
+              "r": "びょうき"
+            },
+            {
+              "t": "やケガもなく、"
+            },
+            {
+              "t": "健康",
+              "r": "けんこう"
+            },
+            {
+              "t": "です。"
+            }
+          ],
+          [
+            {
+              "t": "健康管理",
+              "r": "けんこうかんり"
+            },
+            {
+              "t": "のために、"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "バランスの"
+            },
+            {
+              "t": "良",
+              "r": "よ"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "食事",
+              "r": "しょくじ"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "十分",
+              "r": "じゅうぶん"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "睡眠",
+              "r": "すいみん"
+            },
+            {
+              "t": "をとるようにしています。また、"
+            },
+            {
+              "t": "週",
+              "r": "しゅう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "数回",
+              "r": "すうかい"
+            },
+            {
+              "t": "軽",
+              "r": "かる"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "運動",
+              "r": "うんどう"
+            },
+            {
+              "t": "をして、"
+            },
+            {
+              "t": "体力",
+              "r": "たいりょく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "維持",
+              "r": "いじ"
+            },
+            {
+              "t": "しています。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "はい、体力には自信があります。これまで大きな病気やケガもなく、健康です。",
+          "健康管理のために、毎日バランスの良い食事と十分な睡眠をとるようにしています。また、週に数回軽い運動をして、体力を維持しています。"
+        ],
+        "translations": {
+          "en": [
+            "Yes, I am confident in my physical stamina. I have had no major illnesses or injuries and am in good health.",
+            "To manage my health, I eat well-balanced meals and get enough sleep every day. I also do light exercise several times a week to maintain my stamina."
+          ],
+          "th": [
+            "ครับ/ค่ะ มั่นใจในความแข็งแรงของร่างกาย ที่ผ่านมาไม่เคยเจ็บป่วยหนักหรือบาดเจ็บร้ายแรง สุขภาพแข็งแรงดีครับ/ค่ะ",
+            "เพื่อดูแลสุขภาพ ผม/ดิฉันรับประทานอาหารให้ครบหมู่และนอนหลับพักผ่อนให้เพียงพอทุกวัน รวมถึงออกกำลังกายเบาๆ สัปดาห์ละหลายครั้งเพื่อรักษาความฟิตครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Confirms reliable attendance and stamina for physically active roles.",
+        "th": "ยืนยันความพร้อมด้านสุขภาพและการมาทำงานสม่ำเสมอสำหรับงานที่ต้องใช้แรงกาย"
+      },
+      "key_vocab": [
+        {
+          "word": "体力",
+          "reading": "たいりょく",
+          "meaning_en": "physical stamina",
+          "keigo": false
+        },
+        {
+          "word": "健康管理",
+          "reading": "けんこうかんり",
+          "meaning_en": "health management",
+          "keigo": false
+        },
+        {
+          "word": "睡眠",
+          "reading": "すいみん",
+          "meaning_en": "sleep",
+          "keigo": false
+        },
+        {
+          "word": "維持する",
+          "reading": "いじする",
+          "meaning_en": "to maintain",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "立",
+              "r": "た"
+            },
+            {
+              "t": "ち"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "多",
+              "r": "おお"
+            },
+            {
+              "t": "いですが、"
+            },
+            {
+              "t": "問題",
+              "r": "もんだい"
+            },
+            {
+              "t": "ありませんか。"
+            }
+          ],
+          "plain_jp": "立ち仕事が多いですが、問題ありませんか。",
+          "translations": {
+            "en": "This role involves a lot of standing—will that be okay?",
+            "th": "งานนี้ต้องยืนทำงานเป็นส่วนใหญ่ ไม่มีปัญหาใช่ไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "prac_18_days_off",
+      "sort_order": 18,
+      "source": "created_expansion",
+      "category": "practical",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N5-N4",
+      "title": {
+        "segments": [
+          {
+            "t": "休日",
+            "r": "きゅうじつ"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "過",
+            "r": "す"
+          },
+          {
+            "t": "ごし"
+          },
+          {
+            "t": "方",
+            "r": "かた"
+          }
+        ],
+        "plain_jp": "休日の過ごし方",
+        "subtitle_en": "DAYS OFF & STRESS RELIEF"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "休日",
+            "r": "きゅうじつ"
+          },
+          {
+            "t": "はどのように"
+          },
+          {
+            "t": "過",
+            "r": "す"
+          },
+          {
+            "t": "ごしていますか。"
+          }
+        ],
+        "plain_jp": "休日はどのように過ごしていますか。",
+        "translations": {
+          "en": "How do you spend your days off?",
+          "th": "วันหยุดคุณมักจะทำอะไรบ้าง?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "休日",
+              "r": "きゅうじつ"
+            },
+            {
+              "t": "は、"
+            },
+            {
+              "t": "日本語",
+              "r": "にほんご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "勉強",
+              "r": "べんきょう"
+            },
+            {
+              "t": "をしたり、"
+            },
+            {
+              "t": "料理",
+              "r": "りょうり"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "散歩",
+              "r": "さんぽ"
+            },
+            {
+              "t": "をしてリフレッシュしています。"
+            }
+          ],
+          [
+            {
+              "t": "しっかり"
+            },
+            {
+              "t": "休息",
+              "r": "きゅうそく"
+            },
+            {
+              "t": "をとることでストレスを"
+            },
+            {
+              "t": "解消",
+              "r": "かいしょう"
+            },
+            {
+              "t": "し、"
+            },
+            {
+              "t": "次",
+              "r": "つぎ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "元気",
+              "r": "げんき"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "臨",
+              "r": "のぞ"
+            },
+            {
+              "t": "めるようにしています。"
+            },
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "行",
+              "r": "い"
+            },
+            {
+              "t": "ったら、"
+            },
+            {
+              "t": "地域",
+              "r": "ちいき"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "文化",
+              "r": "ぶんか"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "自然",
+              "r": "しぜん"
+            },
+            {
+              "t": "にも"
+            },
+            {
+              "t": "触",
+              "r": "ふ"
+            },
+            {
+              "t": "れてみたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "休日は、日本語の勉強をしたり、料理や散歩をしてリフレッシュしています。",
+          "しっかり休息をとることでストレスを解消し、次の仕事に元気に臨めるようにしています。日本に行ったら、地域の文化や自然にも触れてみたいです。"
+        ],
+        "translations": {
+          "en": [
+            "On my days off, I refresh myself by studying Japanese, cooking, or going for walks.",
+            "By getting proper rest, I relieve stress so I can approach my next workday with energy. Once I go to Japan, I would also love to experience local culture and nature."
+          ],
+          "th": [
+            "ในวันหยุด ผม/ดิฉันมักจะทบทวนภาษาญี่ปุ่น ทำอาหาร หรือออกไปเดินเล่นเพื่อผ่อนคลายครับ/ค่ะ",
+            "การพักผ่อนอย่างเต็มที่ช่วยคลายความเครียดและทำให้พร้อมกลับมาทำงานอย่างสดใสในวันถัดไป เมื่อไปญี่ปุ่นก็อยากลองสัมผัสวัฒนธรรมและธรรมชาติในท้องถิ่นด้วยครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Checks healthy stress-management habits and warm natural personality.",
+        "th": "ดูบุคลิกที่เป็นธรรมชาติและการจัดการความเครียดอย่างเหมาะสมเมื่อต้องอยู่ไกลบ้าน"
+      },
+      "key_vocab": [
+        {
+          "word": "休日",
+          "reading": "きゅうじつ",
+          "meaning_en": "day off / holiday",
+          "keigo": false
+        },
+        {
+          "word": "休息",
+          "reading": "きゅうそく",
+          "meaning_en": "rest",
+          "keigo": false
+        },
+        {
+          "word": "ストレス解消",
+          "reading": "すとれすかいしょう",
+          "meaning_en": "stress relief",
+          "keigo": false
+        },
+        {
+          "word": "臨む",
+          "reading": "のぞむ",
+          "meaning_en": "to approach / face",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "日本",
+              "r": "にほん"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "行",
+              "r": "い"
+            },
+            {
+              "t": "ってみたい"
+            },
+            {
+              "t": "場所",
+              "r": "ばしょ"
+            },
+            {
+              "t": "はありますか。"
+            }
+          ],
+          "plain_jp": "日本で行ってみたい場所はありますか。",
+          "translations": {
+            "en": "Are there any places in Japan you would like to visit?",
+            "th": "มีสถานที่ในญี่ปุ่นที่อยากลองไปเที่ยวสักครั้งไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "close_19_reverse_questions",
+      "sort_order": 19,
+      "source": "created_expansion",
+      "category": "closing",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "逆質問",
+            "r": "ぎゃくしつもん"
+          }
+        ],
+        "plain_jp": "逆質問",
+        "subtitle_en": "QUESTIONS FOR THE INTERVIEWER"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "最後",
+            "r": "さいご"
+          },
+          {
+            "t": "に、"
+          },
+          {
+            "t": "何",
+            "r": "なに"
+          },
+          {
+            "t": "か"
+          },
+          {
+            "t": "質問",
+            "r": "しつもん"
+          },
+          {
+            "t": "はありますか。"
+          }
+        ],
+        "plain_jp": "最後に、何か質問はありますか。",
+        "translations": {
+          "en": "Finally, do you have any questions for us?",
+          "th": "สุดท้ายนี้ มีคำถามอะไรอยากถามทางเราไหม?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "はい、"
+            },
+            {
+              "t": "一",
+              "r": "ひと"
+            },
+            {
+              "t": "つ"
+            },
+            {
+              "t": "質問",
+              "r": "しつもん"
+            },
+            {
+              "t": "させていただいてもよろしいでしょうか。"
+            }
+          ],
+          [
+            {
+              "t": "入社",
+              "r": "にゅうしゃ"
+            },
+            {
+              "t": "するまでに、"
+            },
+            {
+              "t": "事前",
+              "r": "じぜん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "勉強",
+              "r": "べんきょう"
+            },
+            {
+              "t": "しておくべきことや、"
+            },
+            {
+              "t": "準備",
+              "r": "じゅんび"
+            },
+            {
+              "t": "しておいたほうがよいことはありますか。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "はい、一つ質問させていただいてもよろしいでしょうか。",
+          "入社するまでに、事前に勉強しておくべきことや、準備しておいたほうがよいことはありますか。"
+        ],
+        "translations": {
+          "en": [
+            "Yes, may I ask one question?",
+            "Is there anything I should study or prepare in advance before joining the company?"
+          ],
+          "th": [
+            "ครับ/ค่ะ ขออนุญาตถามสักหนึ่งคำถามได้ไหมครับ/ค่ะ",
+            "ก่อนเริ่มงาน มีเรื่องอะไรที่ผม/ดิฉันควรศึกษาหรือเตรียมตัวล่วงหน้าไว้บ้างไหมครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Never say 'nothing (ありません)'. Asking a preparation-focused question proves strong motivation.",
+        "th": "ห้ามตอบว่า 'ไม่มีคำถาม' เด็ดขาด! การถามเรื่องการเตรียมตัวแสดงให้เห็นความกระตือรือร้นในการร่วมงาน"
+      },
+      "key_vocab": [
+        {
+          "word": "逆質問",
+          "reading": "ぎゃくしつもん",
+          "meaning_en": "reverse question to the interviewer",
+          "keigo": false
+        },
+        {
+          "word": "共通点",
+          "reading": "きょうつうてん",
+          "meaning_en": "common traits",
+          "keigo": false
+        },
+        {
+          "word": "研修",
+          "reading": "けんしゅう",
+          "meaning_en": "company training / onboarding",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [],
+      "alt_options": [
+        {
+          "segments": [
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "活躍",
+              "r": "かつやく"
+            },
+            {
+              "t": "されている"
+            },
+            {
+              "t": "方",
+              "r": "かた"
+            },
+            {
+              "t": "には、どのような"
+            },
+            {
+              "t": "共通点",
+              "r": "きょうつうてん"
+            },
+            {
+              "t": "がありますか。"
+            }
+          ],
+          "plain_jp": "御社で活躍されている方には、どのような共通点がありますか。",
+          "translations": {
+            "en": "What qualities do employees who succeed at your company have in common?",
+            "th": "พนักงานที่ทำงานได้อย่างโดดเด่นในบริษัทของคุณมีจุดร่วมหรือคุณสมบัติแบบไหนครับ/ค่ะ"
+          }
+        },
+        {
+          "segments": [
+            {
+              "t": "入社後",
+              "r": "にゅうしゃご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "研修",
+              "r": "けんしゅう"
+            },
+            {
+              "t": "や、"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "覚",
+              "r": "おぼ"
+            },
+            {
+              "t": "える"
+            },
+            {
+              "t": "流",
+              "r": "なが"
+            },
+            {
+              "t": "れについて"
+            },
+            {
+              "t": "教",
+              "r": "おし"
+            },
+            {
+              "t": "えていただけますでしょうか。"
+            }
+          ],
+          "plain_jp": "入社後の研修や、仕事を覚える流れについて教えていただけますでしょうか。",
+          "translations": {
+            "en": "Could you tell me about the training after joining and the process for learning the job?",
+            "th": "ช่วยเล่าเรื่องการอบรมหลังเข้าทำงานและขั้นตอนการเรียนรู้งานให้ฟังได้ไหมครับ/ค่ะ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "close_20_final_pitch",
+      "sort_order": 20,
+      "source": "created_expansion",
+      "category": "closing",
+      "visa_tracks": [
+        "ssw",
+        "ikusei",
+        "corporate",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "最後",
+            "r": "さいご"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "自己",
+            "r": "じこ"
+          },
+          {
+            "t": "PR"
+          }
+        ],
+        "plain_jp": "最後の自己PR",
+        "subtitle_en": "FINAL CLOSING STATEMENT"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "最後",
+            "r": "さいご"
+          },
+          {
+            "t": "にアピールしたいことや、"
+          },
+          {
+            "t": "伝",
+            "r": "つた"
+          },
+          {
+            "t": "えたいことはありますか。"
+          }
+        ],
+        "plain_jp": "最後にアピールしたいことや、伝えたいことはありますか。",
+        "translations": {
+          "en": "Is there anything else you'd like to highlight or share at the end?",
+          "th": "สุดท้ายนี้ มีอะไรอยากนำเสนอเพิ่มเติมหรือฝากทิ้งท้ายไหม?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "貴重",
+              "r": "きちょう"
+            },
+            {
+              "t": "なお"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "をいただき、"
+            },
+            {
+              "t": "誠",
+              "r": "まこと"
+            },
+            {
+              "t": "にありがとうございました。"
+            }
+          ],
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "はまだ"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "ぶことが"
+            },
+            {
+              "t": "多",
+              "r": "おお"
+            },
+            {
+              "t": "いですが、"
+            },
+            {
+              "t": "誰",
+              "r": "だれ"
+            },
+            {
+              "t": "にも"
+            },
+            {
+              "t": "負",
+              "r": "ま"
+            },
+            {
+              "t": "けないやる"
+            },
+            {
+              "t": "気",
+              "r": "き"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "素直",
+              "r": "すなお"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "学",
+              "r": "まな"
+            },
+            {
+              "t": "ぶ"
+            },
+            {
+              "t": "姿勢",
+              "r": "しせい"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "持",
+              "r": "も"
+            },
+            {
+              "t": "っております。もしご"
+            },
+            {
+              "t": "縁",
+              "r": "えん"
+            },
+            {
+              "t": "をいただけましたら、"
+            },
+            {
+              "t": "一日",
+              "r": "いちにち"
+            },
+            {
+              "t": "も"
+            },
+            {
+              "t": "早",
+              "r": "はや"
+            },
+            {
+              "t": "く"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "のお"
+            },
+            {
+              "t": "役",
+              "r": "やく"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "立",
+              "r": "た"
+            },
+            {
+              "t": "てるよう"
+            },
+            {
+              "t": "全力",
+              "r": "ぜんりょく"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "いたします。どうぞよろしくお"
+            },
+            {
+              "t": "願",
+              "r": "ねが"
+            },
+            {
+              "t": "いいたします。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "本日は貴重なお時間をいただき、誠にありがとうございました。",
+          "私はまだ学ぶことが多いですが、誰にも負けないやる気と素直に学ぶ姿勢を持っております。もしご縁をいただけましたら、一日も早く御社のお役に立てるよう全力で努力いたします。どうぞよろしくお願いいたします。"
+        ],
+        "translations": {
+          "en": [
+            "Thank you very much for your valuable time today.",
+            "Although I still have much to learn, I have unmatched motivation and an open-minded attitude to learn. If I am fortunate enough to be given the opportunity, I will do my utmost to contribute to your company as soon as possible. Thank you for your kind consideration."
+          ],
+          "th": [
+            "ขอบคุณเป็นอย่างยิ่งสำหรับเวลาอันมีค่าในวันนี้ครับ/ค่ะ",
+            "แม้ผม/ดิฉันจะยังมีเรื่องต้องเรียนรู้อีกมาก แต่มีความมุ่งมั่นที่ไม่แพ้ใครและพร้อมเปิดใจเรียนรู้เสมอ หากได้รับโอกาสอันดีนี้ จะทุ่มเทอย่างสุดความสามารถเพื่อทำประโยชน์ให้บริษัทคุณให้เร็วที่สุดครับ/ค่ะ ขอฝากเนื้อฝากตัวด้วยครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Final impression of humility, energy, and polite closure.",
+        "th": "สร้างความประทับใจปิดท้ายด้วยความอ่อนน้อมถ่อมตน พลังบวก และมารยาทที่สุภาพ"
+      },
+      "key_vocab": [
+        {
+          "word": "貴重なお時間",
+          "reading": "きちょうなおじかん",
+          "meaning_en": "valuable time",
+          "keigo": true
+        },
+        {
+          "word": "やる気",
+          "reading": "やるき",
+          "meaning_en": "drive / motivation",
+          "keigo": false
+        },
+        {
+          "word": "ご縁をいただけましたら",
+          "reading": "ごえんをいただけましたら",
+          "meaning_en": "if we are fortunate enough to work together",
+          "keigo": true
+        },
+        {
+          "word": "お役に立つ",
+          "reading": "おやくにたつ",
+          "meaning_en": "to be of service",
+          "keigo": true
+        }
+      ],
+      "follow_up_questions": []
+    },
+    {
+      "id": "ind_21_kaigo_nursing_care",
+      "sort_order": 21,
+      "source": "created_expansion",
+      "category": "industry_kaigo",
+      "visa_tracks": [
+        "ssw",
+        "ikusei"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "介護",
+            "r": "かいご"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "選",
+            "r": "えら"
+          },
+          {
+            "t": "んだ"
+          },
+          {
+            "t": "理由",
+            "r": "りゆう"
+          }
+        ],
+        "plain_jp": "介護の仕事を選んだ理由",
+        "subtitle_en": "NURSING CARE (KAIGO) | SSW INDUSTRY"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "どうして"
+          },
+          {
+            "t": "介護",
+            "r": "かいご"
+          },
+          {
+            "t": "の"
+          },
+          {
+            "t": "仕事",
+            "r": "しごと"
+          },
+          {
+            "t": "を"
+          },
+          {
+            "t": "選",
+            "r": "えら"
+          },
+          {
+            "t": "びましたか。"
+          }
+        ],
+        "plain_jp": "どうして介護の仕事を選びましたか。",
+        "translations": {
+          "en": "Why did you choose nursing care (caregiving) work?",
+          "th": "ทำไมถึงเลือกทำงานด้านการบริบาลผู้สูงอายุ (ไคโกะ)?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "私",
+              "r": "わたし"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "人",
+              "r": "ひと"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "役",
+              "r": "やく"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "立",
+              "r": "た"
+            },
+            {
+              "t": "つ"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "がしたく、"
+            },
+            {
+              "t": "特",
+              "r": "とく"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "高齢者",
+              "r": "こうれいしゃ"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "方",
+              "r": "かた"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "接",
+              "r": "せっ"
+            },
+            {
+              "t": "することが"
+            },
+            {
+              "t": "好",
+              "r": "す"
+            },
+            {
+              "t": "きだからです。"
+            }
+          ],
+          [
+            {
+              "t": "介護",
+              "r": "かいご"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "大変",
+              "r": "たいへん"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "仕事",
+              "r": "しごと"
+            },
+            {
+              "t": "だと"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "いますが、"
+            },
+            {
+              "t": "利用者様",
+              "r": "りようしゃさま"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "笑顔",
+              "r": "えがお"
+            },
+            {
+              "t": "や「ありがとう」という"
+            },
+            {
+              "t": "言葉",
+              "r": "ことば"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "大",
+              "r": "おお"
+            },
+            {
+              "t": "きなやりがいを"
+            },
+            {
+              "t": "感",
+              "r": "かん"
+            },
+            {
+              "t": "じます。"
+            },
+            {
+              "t": "優",
+              "r": "やさ"
+            },
+            {
+              "t": "しさと"
+            },
+            {
+              "t": "責任感",
+              "r": "せきにんかん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "持",
+              "r": "も"
+            },
+            {
+              "t": "ち、"
+            },
+            {
+              "t": "安心",
+              "r": "あんしん"
+            },
+            {
+              "t": "して"
+            },
+            {
+              "t": "過",
+              "r": "す"
+            },
+            {
+              "t": "ごしていただけるよう"
+            },
+            {
+              "t": "丁寧",
+              "r": "ていねい"
+            },
+            {
+              "t": "にサポートしたいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "私は人の役に立つ仕事がしたく、特に高齢者の方と接することが好きだからです。",
+          "介護は大変な仕事だと思いますが、利用者様の笑顔や「ありがとう」という言葉に大きなやりがいを感じます。優しさと責任感を持ち、安心して過ごしていただけるよう丁寧にサポートしたいです。"
+        ],
+        "translations": {
+          "en": [
+            "Because I want to do work that helps people, and I especially enjoy interacting with elderly people.",
+            "I know caregiving is demanding work, but I feel deep fulfillment from residents' smiles and their words of 'thank you.' With kindness and a strong sense of responsibility, I want to support them attentively so they can spend their days with peace of mind."
+          ],
+          "th": [
+            "เพราะผม/ดิฉันอยากทำงานที่ได้ช่วยเหลือผู้อื่น และชอบพูดคุยดูแลผู้สูงอายุเป็นพิเศษครับ/ค่ะ",
+            "ทราบดีว่างานบริบาลเป็นงานที่เหนื่อย แต่รอยยิ้มและคำว่า 'ขอบคุณ' จากผู้ใช้บริการทำให้รู้สึกภูมิใจและมีคุณค่ามาก อยากดูแลอย่างอ่อนโยนและมีความรับผิดชอบเพื่อให้ทุกท่านใช้ชีวิตได้อย่างสบายใจครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Checks empathy, emotional resilience, and authentic desire to care for elderly residents.",
+        "th": "ดูความเห็นอกเห็นใจ ความอดทน และใจรักในงานดูแลผู้สูงอายุอย่างแท้จริง"
+      },
+      "key_vocab": [
+        {
+          "word": "高齢者",
+          "reading": "こうれいしゃ",
+          "meaning_en": "elderly people",
+          "keigo": false
+        },
+        {
+          "word": "利用者様",
+          "reading": "りようしゃさま",
+          "meaning_en": "care facility resident / user",
+          "keigo": true
+        },
+        {
+          "word": "やりがい",
+          "reading": "やりがい",
+          "meaning_en": "sense of fulfillment",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "介護",
+              "r": "かいご"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "現場",
+              "r": "げんば"
+            },
+            {
+              "t": "では"
+            },
+            {
+              "t": "体力",
+              "r": "たいりょく"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "夜勤",
+              "r": "やきん"
+            },
+            {
+              "t": "も"
+            },
+            {
+              "t": "必要",
+              "r": "ひつよう"
+            },
+            {
+              "t": "ですが、"
+            },
+            {
+              "t": "大丈夫",
+              "r": "だいじょうぶ"
+            },
+            {
+              "t": "ですか。"
+            }
+          ],
+          "plain_jp": "介護の現場では体力や夜勤も必要ですが、大丈夫ですか。",
+          "translations": {
+            "en": "Caregiving requires stamina and night shifts—are you prepared for that?",
+            "th": "หน้างานบริบาลต้องใช้แรงกายและมีเข้าเวรดึกด้วย คุณพร้อมไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ind_22_food_hospitality",
+      "sort_order": 22,
+      "source": "created_expansion",
+      "category": "industry_hospitality",
+      "visa_tracks": [
+        "ssw",
+        "baito"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "接客",
+            "r": "せっきゃく"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "大切",
+            "r": "たいせつ"
+          },
+          {
+            "t": "なこと"
+          }
+        ],
+        "plain_jp": "接客で大切なこと",
+        "subtitle_en": "FOOD SERVICE & HOSPITALITY"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "接客",
+            "r": "せっきゃく"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "一番",
+            "r": "いちばん"
+          },
+          {
+            "t": "大切",
+            "r": "たいせつ"
+          },
+          {
+            "t": "なことは"
+          },
+          {
+            "t": "何",
+            "r": "なん"
+          },
+          {
+            "t": "だと"
+          },
+          {
+            "t": "思",
+            "r": "おも"
+          },
+          {
+            "t": "いますか。"
+          }
+        ],
+        "plain_jp": "接客で一番大切なことは何だと思いますか。",
+        "translations": {
+          "en": "What do you think is the most important thing in customer service?",
+          "th": "คุณคิดว่าอะไรสำคัญที่สุดในการบริการลูกค้า?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "お"
+            },
+            {
+              "t": "客様",
+              "r": "きゃくさま"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "気持",
+              "r": "きも"
+            },
+            {
+              "t": "ちに"
+            },
+            {
+              "t": "立",
+              "r": "た"
+            },
+            {
+              "t": "ち、"
+            },
+            {
+              "t": "笑顔",
+              "r": "えがお"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "丁寧",
+              "r": "ていねい"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "言葉遣",
+              "r": "ことばづか"
+            },
+            {
+              "t": "いで"
+            },
+            {
+              "t": "対応",
+              "r": "たいおう"
+            },
+            {
+              "t": "することだと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            }
+          ],
+          [
+            {
+              "t": "忙",
+              "r": "いそが"
+            },
+            {
+              "t": "しい"
+            },
+            {
+              "t": "時",
+              "r": "とき"
+            },
+            {
+              "t": "でも"
+            },
+            {
+              "t": "焦",
+              "r": "あせ"
+            },
+            {
+              "t": "らず、"
+            },
+            {
+              "t": "清潔感",
+              "r": "せいけつかん"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "明",
+              "r": "あか"
+            },
+            {
+              "t": "るい"
+            },
+            {
+              "t": "挨拶",
+              "r": "あいさつ"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "忘",
+              "r": "わす"
+            },
+            {
+              "t": "れないようにしたいです。「また"
+            },
+            {
+              "t": "来",
+              "r": "き"
+            },
+            {
+              "t": "たい」と"
+            },
+            {
+              "t": "思",
+              "r": "おも"
+            },
+            {
+              "t": "っていただける"
+            },
+            {
+              "t": "接客",
+              "r": "せっきゃく"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "目指",
+              "r": "めざ"
+            },
+            {
+              "t": "して"
+            },
+            {
+              "t": "努力",
+              "r": "どりょく"
+            },
+            {
+              "t": "します。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "お客様の気持ちに立ち、笑顔と丁寧な言葉遣いで対応することだと考えております。",
+          "忙しい時でも焦らず、清潔感と明るい挨拶を忘れないようにしたいです。「また来たい」と思っていただける接客を目指して努力します。"
+        ],
+        "translations": {
+          "en": [
+            "I believe it is putting yourself in the customer's shoes and serving them with a smile and polite language.",
+            "Even during busy hours, I want to stay calm and never forget cleanliness and cheerful greetings. I will strive to provide service that makes customers want to visit again."
+          ],
+          "th": [
+            "ผม/ดิฉันคิดว่าคือการเอาใจเขามาใส่ใจเรา และดูแลลูกค้าด้วยรอยยิ้มและคำพูดที่สุภาพครับ/ค่ะ",
+            "แม้ในช่วงเวลาที่ยุ่งก็จะตั้งสติไม่ลนลาน รักษาความสะอาด และไม่ลืมการทักทายที่สดใส จะตั้งใจให้บริการจนลูกค้าอยากกลับมาใช้บริการอีกครั้งครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Tests omotenashi (hospitality) mindset, cleanliness, and calm behavior during rush hours.",
+        "th": "ดูจิตใจบริการแบบโอโมเตะนาชิ ความสะอาด และความใจเย็นในช่วงเวลาเร่งด่วน"
+      },
+      "key_vocab": [
+        {
+          "word": "接客",
+          "reading": "せっきゃく",
+          "meaning_en": "customer service",
+          "keigo": false
+        },
+        {
+          "word": "言葉遣い",
+          "reading": "ことばづかい",
+          "meaning_en": "wording / polite phrasing",
+          "keigo": false
+        },
+        {
+          "word": "清潔感",
+          "reading": "せいけつかん",
+          "meaning_en": "clean, neat appearance",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "お"
+            },
+            {
+              "t": "客様",
+              "r": "きゃくさま"
+            },
+            {
+              "t": "からクレームを"
+            },
+            {
+              "t": "受",
+              "r": "う"
+            },
+            {
+              "t": "けたら、まずどうしますか。"
+            }
+          ],
+          "plain_jp": "お客様からクレームを受けたら、まずどうしますか。",
+          "translations": {
+            "en": "If a customer makes a complaint, what is the first thing you would do?",
+            "th": "หากลูกค้าร้องเรียนหรือแสดงความไม่พอใจ สิ่งแรกที่คุณจะทำคืออะไร?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ind_23_manufacturing_factory",
+      "sort_order": 23,
+      "source": "created_expansion",
+      "category": "industry_manufacturing",
+      "visa_tracks": [
+        "ssw",
+        "ikusei"
+      ],
+      "jlpt_level": "N4-N3",
+      "title": {
+        "segments": [
+          {
+            "t": "工場",
+            "r": "こうじょう"
+          },
+          {
+            "t": "・"
+          },
+          {
+            "t": "製造現場",
+            "r": "せいぞうげんば"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "気",
+            "r": "き"
+          },
+          {
+            "t": "をつけたいこと"
+          }
+        ],
+        "plain_jp": "工場・製造現場で気をつけたいこと",
+        "subtitle_en": "MANUFACTURING & FOOD PROCESSING | 5S & SAFETY"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "工場",
+            "r": "こうじょう"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "働",
+            "r": "はたら"
+          },
+          {
+            "t": "く"
+          },
+          {
+            "t": "上",
+            "r": "うえ"
+          },
+          {
+            "t": "で、"
+          },
+          {
+            "t": "気",
+            "r": "き"
+          },
+          {
+            "t": "をつけたいことは"
+          },
+          {
+            "t": "何",
+            "r": "なん"
+          },
+          {
+            "t": "ですか。"
+          }
+        ],
+        "plain_jp": "工場で働く上で、気をつけたいことは何ですか。",
+        "translations": {
+          "en": "What do you want to be careful about when working in a factory?",
+          "th": "ในการทำงานโรงงาน มีเรื่องอะไรที่คุณอยากระมัดระวังเป็นพิเศษ?"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "「"
+            },
+            {
+              "t": "安全第一",
+              "r": "あんぜんだいいち"
+            },
+            {
+              "t": "」と「"
+            },
+            {
+              "t": "衛生管理",
+              "r": "えいせいかんり"
+            },
+            {
+              "t": "」を"
+            },
+            {
+              "t": "徹底",
+              "r": "てってい"
+            },
+            {
+              "t": "することです。"
+            }
+          ],
+          [
+            {
+              "t": "機械",
+              "r": "きかい"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "操作",
+              "r": "そうさ"
+            },
+            {
+              "t": "や"
+            },
+            {
+              "t": "作業手順",
+              "r": "さぎょうてじゅん"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "必",
+              "r": "かなら"
+            },
+            {
+              "t": "ずマニュアル"
+            },
+            {
+              "t": "通",
+              "r": "どお"
+            },
+            {
+              "t": "りに"
+            },
+            {
+              "t": "行",
+              "r": "おこな"
+            },
+            {
+              "t": "い、"
+            },
+            {
+              "t": "少",
+              "r": "すこ"
+            },
+            {
+              "t": "しでも"
+            },
+            {
+              "t": "異変",
+              "r": "いへん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "気",
+              "r": "き"
+            },
+            {
+              "t": "づいたらすぐ"
+            },
+            {
+              "t": "報告",
+              "r": "ほうこく"
+            },
+            {
+              "t": "します。また、"
+            },
+            {
+              "t": "整理整頓",
+              "r": "せいりせいとん"
+            },
+            {
+              "t": "などの「"
+            },
+            {
+              "t": "5S",
+              "r": "ごえす"
+            },
+            {
+              "t": "」を"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "高品質",
+              "r": "こうひんしつ"
+            },
+            {
+              "t": "な"
+            },
+            {
+              "t": "製品",
+              "r": "せいひん"
+            },
+            {
+              "t": "づくりに"
+            },
+            {
+              "t": "貢献",
+              "r": "こうけん"
+            },
+            {
+              "t": "したいです。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "「安全第一」と「衛生管理」を徹底することです。",
+          "機械の操作や作業手順は必ずマニュアル通りに行い、少しでも異変に気づいたらすぐ報告します。また、整理整頓などの「5S」を毎日守り、高品質な製品づくりに貢献したいです。"
+        ],
+        "translations": {
+          "en": [
+            "Thoroughly practicing 'Safety First' and 'Hygiene Control.'",
+            "I will always operate machinery and follow work procedures strictly according to the manual, and report even the slightest abnormality immediately. I will also follow '5S' practices like organization and tidiness every day to contribute to making high-quality products."
+          ],
+          "th": [
+            "คือการยึดมั่นใน 'ความปลอดภัยต้องมาก่อน' และ 'การจัดการสุขอนามัย' อย่างเคร่งครัดครับ/ค่ะ",
+            "จะใช้งานเครื่องจักรและปฏิบัติตามขั้นตอนในคู่มือเสมอ หากสังเกตเห็นความผิดปกติแม้เพียงเล็กน้อยจะรีบรายงานทันที รวมถึงปฏิบัติตามหลัก '5ส (5S)' ทุกวันเพื่อร่วมสร้างสินค้าคุณภาพสูงครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [],
+      "slot_defaults": {},
+      "interviewer_intent": {
+        "en": "Tests safety compliance, hygiene awareness, and familiarity with Japanese factory 5S culture.",
+        "th": "ตรวจสอบความตระหนักด้านความปลอดภัย สุขอนามัย และความเข้าใจระบบ 5S ของโรงงานญี่ปุ่น"
+      },
+      "key_vocab": [
+        {
+          "word": "安全第一",
+          "reading": "あんぜんだいいち",
+          "meaning_en": "Safety First",
+          "keigo": false
+        },
+        {
+          "word": "衛生管理",
+          "reading": "えいせいかんり",
+          "meaning_en": "hygiene management",
+          "keigo": false
+        },
+        {
+          "word": "作業手順",
+          "reading": "さぎょうてじゅん",
+          "meaning_en": "work procedure",
+          "keigo": false
+        },
+        {
+          "word": "整理整頓",
+          "reading": "せいりせいとん",
+          "meaning_en": "organization & tidiness (part of 5S)",
+          "keigo": false
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "同",
+              "r": "おな"
+            },
+            {
+              "t": "じ"
+            },
+            {
+              "t": "作業",
+              "r": "さぎょう"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "毎日",
+              "r": "まいにち"
+            },
+            {
+              "t": "丁寧",
+              "r": "ていねい"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "続",
+              "r": "つづ"
+            },
+            {
+              "t": "けることは"
+            },
+            {
+              "t": "得意",
+              "r": "とくい"
+            },
+            {
+              "t": "ですか。"
+            }
+          ],
+          "plain_jp": "同じ作業を毎日丁寧に続けることは得意ですか。",
+          "translations": {
+            "en": "Are you good at performing repetitive tasks carefully every day?",
+            "th": "คุณถนัดการทำงานซ้ำๆ เดิมๆ อย่างละเอียดทุกวันไหม?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ind_24_tech_corporate",
+      "sort_order": 24,
+      "source": "created_expansion",
+      "category": "industry_tech_office",
+      "visa_tracks": [
+        "corporate"
+      ],
+      "jlpt_level": "N3-N2",
+      "title": {
+        "segments": [
+          {
+            "t": "実務経験",
+            "r": "じつむけいけん"
+          },
+          {
+            "t": "と"
+          },
+          {
+            "t": "活",
+            "r": "い"
+          },
+          {
+            "t": "かせるスキル"
+          }
+        ],
+        "plain_jp": "実務経験と活かせるスキル",
+        "subtitle_en": "TECH & CORPORATE EXPERIENCE"
+      },
+      "question": {
+        "segments": [
+          {
+            "t": "これまでの"
+          },
+          {
+            "t": "実務経験",
+            "r": "じつむけいけん"
+          },
+          {
+            "t": "と、"
+          },
+          {
+            "t": "当社",
+            "r": "とうしゃ"
+          },
+          {
+            "t": "で"
+          },
+          {
+            "t": "活",
+            "r": "い"
+          },
+          {
+            "t": "かせるスキルを"
+          },
+          {
+            "t": "教",
+            "r": "おし"
+          },
+          {
+            "t": "えてください。"
+          }
+        ],
+        "plain_jp": "これまでの実務経験と、当社で活かせるスキルを教えてください。",
+        "translations": {
+          "en": "Please tell us about your practical experience and the skills you can contribute to our company.",
+          "th": "ช่วยเล่าประสบการณ์ทำงานที่ผ่านมาและทักษะที่นำมาใช้กับบริษัทเราได้"
+        }
+      },
+      "answer": {
+        "paragraphs_segments": [
+          [
+            {
+              "t": "これまでに"
+            },
+            {
+              "slot": "YEARS_EXP"
+            },
+            {
+              "t": "年間",
+              "r": "ねんかん"
+            },
+            {
+              "t": "、"
+            },
+            {
+              "slot": "TECH_OR_DOMAIN"
+            },
+            {
+              "t": "の"
+            },
+            {
+              "t": "業務",
+              "r": "ぎょうむ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "携",
+              "r": "たずさ"
+            },
+            {
+              "t": "わってまいりました。"
+            }
+          ],
+          [
+            {
+              "t": "特",
+              "r": "とく"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "slot": "KEY_SKILL"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "強",
+              "r": "つよ"
+            },
+            {
+              "t": "みです。"
+            },
+            {
+              "t": "過去",
+              "r": "かこ"
+            },
+            {
+              "t": "のプロジェクトでは、メンバーと"
+            },
+            {
+              "t": "密",
+              "r": "みつ"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "連携",
+              "r": "れんけい"
+            },
+            {
+              "t": "することで"
+            },
+            {
+              "t": "納期",
+              "r": "のうき"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "守",
+              "r": "まも"
+            },
+            {
+              "t": "り、"
+            },
+            {
+              "t": "品質改善",
+              "r": "ひんしつかいぜん"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "貢献",
+              "r": "こうけん"
+            },
+            {
+              "t": "しました。この"
+            },
+            {
+              "t": "経験",
+              "r": "けいけん"
+            },
+            {
+              "t": "を"
+            },
+            {
+              "t": "活",
+              "r": "い"
+            },
+            {
+              "t": "かし、"
+            },
+            {
+              "t": "御社",
+              "r": "おんしゃ"
+            },
+            {
+              "t": "のサービス"
+            },
+            {
+              "t": "成長",
+              "r": "せいちょう"
+            },
+            {
+              "t": "に"
+            },
+            {
+              "t": "寄与",
+              "r": "きよ"
+            },
+            {
+              "t": "したいと"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えております。"
+            }
+          ]
+        ],
+        "paragraphs_plain_jp": [
+          "これまでに3年間、Webアプリ開発の業務に携わってまいりました。",
+          "特に課題解決力とチーム開発が強みです。過去のプロジェクトでは、メンバーと密に連携することで納期を守り、品質改善に貢献しました。この経験を活かし、御社のサービス成長に寄与したいと考えております。"
+        ],
+        "translations": {
+          "en": [
+            "For the past {{YEARS_EXP}} years, I have been involved in {{TECH_OR_DOMAIN}}.",
+            "My particular strengths are {{KEY_SKILL}}. In past projects, by coordinating closely with team members, I met deadlines and contributed to quality improvements. Leveraging this experience, I hope to contribute to the growth of your company's services."
+          ],
+          "th": [
+            "ที่ผ่านมาเป็นเวลา {{YEARS_EXP}} ปี ผม/ดิฉันทำงานในสาย {{TECH_OR_DOMAIN}} มาโดยตลอดครับ/ค่ะ",
+            "จุดแข็งคือ {{KEY_SKILL}} ในโปรเจกต์ที่ผ่านมา ผม/ดิฉันประสานงานกับทีมอย่างใกล้ชิดจนส่งงานตรงเวลาและช่วยยกระดับคุณภาพงานได้ จึงอยากนำประสบการณ์นี้มาช่วยผลักดันการเติบโตของบริการบริษัทคุณครับ/ค่ะ"
+          ]
+        }
+      },
+      "slots_supported": [
+        "YEARS_EXP",
+        "TECH_OR_DOMAIN",
+        "KEY_SKILL"
+      ],
+      "slot_defaults": {
+        "YEARS_EXP": [
+          {
+            "t": "3"
+          }
+        ],
+        "TECH_OR_DOMAIN": [
+          {
+            "t": "Webアプリ"
+          },
+          {
+            "t": "開発",
+            "r": "かいはつ"
+          }
+        ],
+        "KEY_SKILL": [
+          {
+            "t": "課題解決力",
+            "r": "かだいかいけつりょく"
+          },
+          {
+            "t": "とチーム"
+          },
+          {
+            "t": "開発",
+            "r": "かいはつ"
+          }
+        ]
+      },
+      "interviewer_intent": {
+        "en": "Evaluates concrete professional output, deadline ownership, and N3-N2 business Keigo.",
+        "th": "ประเมินผลงานจริง ความรับผิดชอบต่อเดดไลน์ และการใช้ภาษาสุภาพระดับธุรกิจ (N3-N2)"
+      },
+      "key_vocab": [
+        {
+          "word": "携わってまいりました",
+          "reading": "たずさわってまいりました",
+          "meaning_en": "have been engaged in (humble)",
+          "keigo": true
+        },
+        {
+          "word": "密に連携する",
+          "reading": "みつにれんけいする",
+          "meaning_en": "to coordinate closely",
+          "keigo": false
+        },
+        {
+          "word": "納期",
+          "reading": "のうき",
+          "meaning_en": "deadline / delivery date",
+          "keigo": false
+        },
+        {
+          "word": "寄与する",
+          "reading": "きよする",
+          "meaning_en": "to contribute (formal)",
+          "keigo": true
+        }
+      ],
+      "follow_up_questions": [
+        {
+          "segments": [
+            {
+              "t": "チーム"
+            },
+            {
+              "t": "開発",
+              "r": "かいはつ"
+            },
+            {
+              "t": "で"
+            },
+            {
+              "t": "意見",
+              "r": "いけん"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "対立",
+              "r": "たいりつ"
+            },
+            {
+              "t": "した"
+            },
+            {
+              "t": "時",
+              "r": "とき"
+            },
+            {
+              "t": "、どう"
+            },
+            {
+              "t": "解決",
+              "r": "かいけつ"
+            },
+            {
+              "t": "しましたか。"
+            }
+          ],
+          "plain_jp": "チーム開発で意見が対立した時、どう解決しましたか。",
+          "translations": {
+            "en": "How did you resolve technical or team disagreements in past projects?",
+            "th": "เวลาทำงานเป็นทีมแล้วมีความเห็นต่างกัน คุณแก้ไขอย่างไร?"
+          }
+        }
+      ]
+    }
+  ],
+  "etiquette_modules": [
+    {
+      "id": "etiq_01_entering",
+      "step": 1,
+      "title": {
+        "segments": [
+          {
+            "t": "入室",
+            "r": "にゅうしつ"
+          }
+        ],
+        "plain_jp": "入室",
+        "en": "Entering the Room",
+        "th": "การเข้าห้องสัมภาษณ์"
+      },
+      "bow_angle_deg": 30,
+      "instructions": {
+        "en": "Knock gently 3 times. After hearing 'Douzo', say the phrase below, enter, close the door facing it with both hands, then turn, bow 30°, and introduce yourself.",
+        "th": "เคาะประตูเบาๆ 3 ครั้ง (2 ครั้งใช้เช็กห้องน้ำ!) เมื่อได้ยินคำว่า 'โดโซะ' ให้พูดประโยคแรก เปิดประตูเข้ามา หันกลับไปปิดประตูด้วยสองมือเบาๆ แล้วหันหน้าโค้ง 30° พร้อมแนะนำตัว"
+      },
+      "phrases": [
+        {
+          "segments": [
+            {
+              "t": "失礼",
+              "r": "しつれい"
+            },
+            {
+              "t": "いたします。"
+            }
+          ],
+          "plain_jp": "失礼いたします。",
+          "translations": {
+            "en": "Excuse me (entering).",
+            "th": "ขออนุญาตครับ/ค่ะ (ขณะเข้าห้อง)"
+          }
+        },
+        {
+          "segments": [
+            {
+              "slot": "NAME_KATAKANA"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "します。"
+            },
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "はよろしくお"
+            },
+            {
+              "t": "願",
+              "r": "ねが"
+            },
+            {
+              "t": "いいたします。"
+            }
+          ],
+          "plain_jp": "{{NAME_KATAKANA}}と申します。本日はよろしくお願いいたします。",
+          "translations": {
+            "en": "My name is {{NAME_KATAKANA}}. Thank you for your time today.",
+            "th": "ผม/ดิฉันชื่อ {{NAME_KATAKANA}} ครับ/ค่ะ วันนี้ขอฝากเนื้อฝากตัวด้วยครับ/ค่ะ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "etiq_02_sitting",
+      "step": 2,
+      "title": {
+        "segments": [
+          {
+            "t": "着席",
+            "r": "ちゃくせき"
+          }
+        ],
+        "plain_jp": "着席",
+        "en": "Sitting Down",
+        "th": "การนั่งเก้าอี้"
+      },
+      "bow_angle_deg": 15,
+      "instructions": {
+        "en": "Stand next to the left side of the chair. Never sit until invited ('Douzo okake kudasai'). Bow slightly and say:",
+        "th": "เดินไปยืนตรงข้างซ้ายของเก้าอี้ ห้ามนั่งเองจนกว่าผู้สัมภาษณ์จะเชิญ ('โดโซะ โอคาเคะ คุดาไซ') จากนั้นโค้งเล็กน้อยแล้วพูดว่า:"
+      },
+      "phrases": [
+        {
+          "segments": [
+            {
+              "t": "失礼",
+              "r": "しつれい"
+            },
+            {
+              "t": "いたします。"
+            }
+          ],
+          "plain_jp": "失礼いたします。",
+          "translations": {
+            "en": "Excuse me (taking a seat).",
+            "th": "ขออนุญาตครับ/ค่ะ (ขณะนั่งลง)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "etiq_03_survival",
+      "step": 3,
+      "title": {
+        "segments": [
+          {
+            "t": "困",
+            "r": "こま"
+          },
+          {
+            "t": "った"
+          },
+          {
+            "t": "時",
+            "r": "とき"
+          },
+          {
+            "t": "のフレーズ"
+          }
+        ],
+        "plain_jp": "困った時のフレーズ",
+        "en": "Emergency Survival Phrases",
+        "th": "ประโยคช่วยชีวิตเมื่อติดขัด"
+      },
+      "bow_angle_deg": 0,
+      "instructions": {
+        "en": "Use these polite recovery phrases instead of freezing in silence—interviewers respect polite clarification!",
+        "th": "ใช้ประโยคเหล่านี้อย่างสุภาพแทนการเงียบไปเฉยๆ ผู้สัมภาษณ์ญี่ปุ่นชื่นชมคนที่กล้าขอทวนอย่างมีมารยาท!"
+      },
+      "phrases": [
+        {
+          "segments": [
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "訳",
+              "r": "わけ"
+            },
+            {
+              "t": "ございません。もう"
+            },
+            {
+              "t": "一度",
+              "r": "いちど"
+            },
+            {
+              "t": "ゆっくりおっしゃっていただけますか。"
+            }
+          ],
+          "plain_jp": "申し訳ございません。もう一度ゆっくりおっしゃっていただけますか。",
+          "translations": {
+            "en": "I apologize. Could you please say that once more slowly?",
+            "th": "ขออภัยเป็นอย่างสูงครับ/ค่ะ รบกวนช่วยพูดช้าๆ อีกครั้งได้ไหมครับ/ค่ะ"
+          }
+        },
+        {
+          "segments": [
+            {
+              "t": "少",
+              "r": "すこ"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "考",
+              "r": "かんが"
+            },
+            {
+              "t": "えるお"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "をいただいてもよろしいでしょうか。"
+            }
+          ],
+          "plain_jp": "少し考えるお時間をいただいてもよろしいでしょうか。",
+          "translations": {
+            "en": "May I take a brief moment to think?",
+            "th": "ขออนุญาตใช้เวลาคิดสักครู่ได้ไหมครับ/ค่ะ"
+          }
+        },
+        {
+          "segments": [
+            {
+              "t": "失礼",
+              "r": "しつれい"
+            },
+            {
+              "t": "いたしました。もう"
+            },
+            {
+              "t": "一度",
+              "r": "いちど"
+            },
+            {
+              "t": "言",
+              "r": "い"
+            },
+            {
+              "t": "い"
+            },
+            {
+              "t": "直",
+              "r": "なお"
+            },
+            {
+              "t": "してもよろしいでしょうか。"
+            }
+          ],
+          "plain_jp": "失礼いたしました。もう一度言い直してもよろしいでしょうか。",
+          "translations": {
+            "en": "Excuse me. May I rephrase that?",
+            "th": "ขออภัยครับ/ค่ะ ขออนุญาตพูดใหม่อีกครั้งได้ไหมครับ/ค่ะ"
+          }
+        },
+        {
+          "segments": [
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "し"
+            },
+            {
+              "t": "訳",
+              "r": "わけ"
+            },
+            {
+              "t": "ございません。"
+            },
+            {
+              "t": "音声",
+              "r": "おんせい"
+            },
+            {
+              "t": "が"
+            },
+            {
+              "t": "途切",
+              "r": "とぎ"
+            },
+            {
+              "t": "れてしまいました。もう"
+            },
+            {
+              "t": "一度",
+              "r": "いちど"
+            },
+            {
+              "t": "お"
+            },
+            {
+              "t": "願",
+              "r": "ねが"
+            },
+            {
+              "t": "いいたします。"
+            }
+          ],
+          "plain_jp": "申し訳ございません。音声が途切れてしまいました。もう一度お願いいたします。",
+          "translations": {
+            "en": "I apologize, the audio cut out. Could you please repeat that?",
+            "th": "ขออภัยครับ/ค่ะ สัญญาณเสียงขาดหายไป รบกวนพูดอีกครั้งได้ไหมครับ/ค่ะ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "etiq_04_online",
+      "step": 4,
+      "title": {
+        "segments": [
+          {
+            "t": "オンライン"
+          },
+          {
+            "t": "面接",
+            "r": "めんせつ"
+          }
+        ],
+        "plain_jp": "オンライン面接",
+        "en": "Online (Zoom/Teams) Opening",
+        "th": "สัมภาษณ์ออนไลน์ (Zoom/Teams)"
+      },
+      "bow_angle_deg": 30,
+      "instructions": {
+        "en": "Join 5-10 min early, camera at eye level, good lighting. Confirm audio/video politely at the start:",
+        "th": "เข้าห้องล่วงหน้า 5-10 นาที ตั้งกล้องระดับสายตา ฉากหลังเรียบร้อย แสงสว่างพอดี มองที่เลนส์กล้อง และทักทายเช็กเสียง/ภาพตอนเริ่มต้น:"
+      },
+      "phrases": [
+        {
+          "segments": [
+            {
+              "t": "はじめまして。"
+            },
+            {
+              "slot": "NAME_KATAKANA"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "申",
+              "r": "もう"
+            },
+            {
+              "t": "します。"
+            },
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "はお"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "をいただき、ありがとうございます。"
+            },
+            {
+              "t": "音声",
+              "r": "おんせい"
+            },
+            {
+              "t": "と"
+            },
+            {
+              "t": "映像",
+              "r": "えいぞう"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "問題",
+              "r": "もんだい"
+            },
+            {
+              "t": "ございませんでしょうか。"
+            }
+          ],
+          "plain_jp": "はじめまして。{{NAME_KATAKANA}}と申します。本日はお時間をいただき、ありがとうございます。音声と映像は問題ございませんでしょうか。",
+          "translations": {
+            "en": "Nice to meet you, my name is {{NAME_KATAKANA}}. Thank you for your time today. Are my audio and video clear?",
+            "th": "ยินดีที่ได้รู้จักครับ/ค่ะ ผม/ดิฉันชื่อ {{NAME_KATAKANA}} ขอบคุณที่สละเวลาในวันนี้ เสียงและภาพชัดเจนดีไหมครับ/ค่ะ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "etiq_05_leaving",
+      "step": 5,
+      "title": {
+        "segments": [
+          {
+            "t": "退室",
+            "r": "たいしつ"
+          }
+        ],
+        "plain_jp": "退室",
+        "en": "Leaving the Room",
+        "th": "การออกจากห้องสัมภาษณ์"
+      },
+      "bow_angle_deg": 45,
+      "instructions": {
+        "en": "Thank them while seated, stand next to the chair and bow 45°, walk to the door, turn and bow once more before leaving quietly.",
+        "th": "กล่าวขอบคุณขณะนั่งก่อน จากนั้นลุกขึ้นยืนข้างเก้าอี้ โค้ง 45° แล้วเดินไปที่ประตู หันกลับมาโค้งอีกครั้งก่อนปิดประตูเบาๆ (ถ้าออนไลน์ให้ยิ้มและโค้งจนอีกฝ่ายวางสาย)"
+      },
+      "phrases": [
+        {
+          "segments": [
+            {
+              "t": "本日",
+              "r": "ほんじつ"
+            },
+            {
+              "t": "は"
+            },
+            {
+              "t": "貴重",
+              "r": "きちょう"
+            },
+            {
+              "t": "なお"
+            },
+            {
+              "t": "時間",
+              "r": "じかん"
+            },
+            {
+              "t": "をいただき、"
+            },
+            {
+              "t": "誠",
+              "r": "まこと"
+            },
+            {
+              "t": "にありがとうございました。"
+            }
+          ],
+          "plain_jp": "本日は貴重なお時間をいただき、誠にありがとうございました。",
+          "translations": {
+            "en": "Thank you very much for your valuable time today.",
+            "th": "ขอบคุณเป็นอย่างยิ่งสำหรับเวลาอันมีค่าในวันนี้ครับ/ค่ะ"
+          }
+        },
+        {
+          "segments": [
+            {
+              "t": "失礼",
+              "r": "しつれい"
+            },
+            {
+              "t": "いたします。"
+            }
+          ],
+          "plain_jp": "失礼いたします。",
+          "translations": {
+            "en": "Excuse me (taking my leave).",
+            "th": "ขอตัวลาครับ/ค่ะ"
+          }
+        }
+      ]
+    }
+  ],
+  "keigo_cheatsheet": [
+    {
+      "casual": "貴社 (เขียนเท่านั้น!) / あなたの会社",
+      "interview_keigo": "御社 (おんしゃ)",
+      "en": "Your company (spoken)",
+      "th": "บริษัทของคุณ (ภาษาพูดในสัมภาษณ์)"
+    },
+    {
+      "casual": "僕 / あたし / 俺",
+      "interview_keigo": "私 (わたし / わたくし)",
+      "en": "I / Me",
+      "th": "ผม / ดิฉัน"
+    },
+    {
+      "casual": "〜と言います",
+      "interview_keigo": "〜と申します (もうします)",
+      "en": "My name is ~",
+      "th": "ชื่อ ~ ครับ/ค่ะ (ถ่อมตน)"
+    },
+    {
+      "casual": "知っています",
+      "interview_keigo": "存じております (ぞんじております)",
+      "en": "I know / am aware",
+      "th": "ทราบดีครับ/ค่ะ"
+    },
+    {
+      "casual": "思います",
+      "interview_keigo": "考えております / 思っております",
+      "en": "I think / believe",
+      "th": "คิดว่า / ตั้งใจว่า (สุภาพ)"
+    },
+    {
+      "casual": "すみません",
+      "interview_keigo": "申し訳ございません (もうしわけございません)",
+      "en": "I sincerely apologize",
+      "th": "ขออภัยเป็นอย่างสูงครับ/ค่ะ"
+    },
+    {
+      "casual": "分かりました",
+      "interview_keigo": "承知いたしました / かしこまりました",
+      "en": "Understood / Certainly",
+      "th": "รับทราบครับ/ค่ะ"
+    }
+  ],
+  "persona_presets": [
+    {
+      "id": "lama_buddha",
+      "label": "Lama Buddha (Source Card — General)",
+      "name_en": "Lama Buddha",
+      "name_katakana": "ラマ・ブッダ",
+      "age": "23",
+      "hobby_1_jp": "読書(どくしょ)",
+      "hobby_1_en": "reading",
+      "hobby_2_jp": "サッカー",
+      "hobby_2_en": "soccer",
+      "target_industry_jp": "日本(にほん)のモノづくり",
+      "target_industry_en": "Japanese manufacturing",
+      "study_duration_jp": "1年間(いちねんかん)",
+      "study_duration_en": "1 year",
+      "past_role_jp": "販売(はんばい)スタッフ",
+      "past_role_en": "retail staff",
+      "past_duration_jp": "2年間(にねんかん)",
+      "past_duration_en": "2 years",
+      "main_duty_jp": "接客(せっきゃく)と在庫管理(ざいこかんり)",
+      "main_duty_en": "customer service and inventory",
+      "years_exp": "2",
+      "tech_domain_jp": "品質管理(ひんしつかんり)",
+      "tech_domain_en": "quality control",
+      "key_skill_jp": "正確(せいかく)な作業(さぎょう)とチームワーク",
+      "key_skill_en": "accurate operations and teamwork"
+    },
+    {
+      "id": "kc_saileja",
+      "label": "K.C. Saileja (Source Card — Hospitality)",
+      "name_en": "K.C. Saileja",
+      "name_katakana": "ケー・シー・サイレジャ",
+      "age": "19",
+      "hobby_1_jp": "料理(りょうり)",
+      "hobby_1_en": "cooking",
+      "hobby_2_jp": "ダンス",
+      "hobby_2_en": "dancing",
+      "target_industry_jp": "お客様(きゃくさま)に喜(よろこ)んでいただける接客(せっきゃく)の仕事(しごと)",
+      "target_industry_en": "hospitality work that brings joy to guests",
+      "study_duration_jp": "1年半(いちねんはん)",
+      "study_duration_en": "1.5 years",
+      "past_role_jp": "飲食店(いんしょくてん)のホールスタッフ",
+      "past_role_en": "restaurant hall staff",
+      "past_duration_jp": "1年間(いちねんかん)",
+      "past_duration_en": "1 year",
+      "main_duty_jp": "案内(あんない)・配膳(はいぜん)・清掃(せいそう)",
+      "main_duty_en": "seating guests, serving, and cleaning",
+      "years_exp": "1",
+      "tech_domain_jp": "ホテル接客(せっきゃく)",
+      "tech_domain_en": "hotel hospitality",
+      "key_skill_jp": "笑顔(えがお)の対応(たいおう)と気配(きくば)り",
+      "key_skill_en": "warm service and attentiveness"
+    },
+    {
+      "id": "somchai_kaigo",
+      "label": "Somchai (Thailand — SSW Caregiving)",
+      "name_en": "Somchai",
+      "name_katakana": "ソムチャイ",
+      "age": "25",
+      "hobby_1_jp": "料理(りょうり)",
+      "hobby_1_en": "cooking",
+      "hobby_2_jp": "ランニング",
+      "hobby_2_en": "running",
+      "target_industry_jp": "高齢者(こうれいしゃ)を支(ささ)える介護(かいご)の仕事(しごと)",
+      "target_industry_en": "caregiving work supporting the elderly",
+      "study_duration_jp": "1年間(いちねんかん)",
+      "study_duration_en": "1 year",
+      "past_role_jp": "病院(びょういん)の看護助手(かんごじょしゅ)",
+      "past_role_en": "hospital nursing assistant",
+      "past_duration_jp": "2年間(にねんかん)",
+      "past_duration_en": "2 years",
+      "main_duty_jp": "患者様(かんじゃさま)のサポートと清掃(せいそう)",
+      "main_duty_en": "patient support and hygiene care",
+      "years_exp": "2",
+      "tech_domain_jp": "介護(かいご)サポート",
+      "tech_domain_en": "caregiving support",
+      "key_skill_jp": "優(やさ)しいコミュニケーションと体力(たいりょく)",
+      "key_skill_en": "gentle communication and stamina"
+    },
+    {
+      "id": "minh_tech",
+      "label": "Minh Nguyen (IT Engineer — ESHIS Visa)",
+      "name_en": "Minh Nguyen",
+      "name_katakana": "ミン・グエン",
+      "age": "27",
+      "hobby_1_jp": "写真撮影(しゃしんさつえい)",
+      "hobby_1_en": "photography",
+      "hobby_2_jp": "読書(どくしょ)",
+      "hobby_2_en": "reading",
+      "target_industry_jp": "ITサービス開発(かいはつ)",
+      "target_industry_en": "IT service development",
+      "study_duration_jp": "2年間(にねんかん)",
+      "study_duration_en": "2 years",
+      "past_role_jp": "Webエンジニア",
+      "past_role_en": "Web Engineer",
+      "past_duration_jp": "3年間(さんねんかん)",
+      "past_duration_en": "3 years",
+      "main_duty_jp": "フロントエンド・API開発(かいはつ)",
+      "main_duty_en": "frontend and API development",
+      "years_exp": "3",
+      "tech_domain_jp": "Webアプリ開発(かいはつ)",
+      "tech_domain_en": "Web application development",
+      "key_skill_jp": "課題解決力(かだいかいけつりょく)とチーム開発(かいはつ)",
+      "key_skill_en": "problem-solving and collaborative development"
+    }
+  ]
+}

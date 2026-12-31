@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mensetsu Studio (面接スタジオ) — Japanese Job Interview Prep</title>
+  <meta name="description" content="Minimalist Japanese job interview study cards with furigana, personal script studio, audio shadowing, etiquette walkthrough, mock interview drill, and HD PNG card export." />
+  <meta name="theme-color" content="#C53D2F" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Top Navigation Header -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome" role="button" tabindex="0">
+        <span class="hanko-mark" aria-hidden="true">面</span>
+        <div class="brand-text">
+          <span class="brand-title">Mensetsu Studio</span>
+          <span class="brand-sub">面接練習 · Japanese Interview Prep</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button class="nav-tab active" data-view="study">
+          <span class="nav-jp">学習</span> Study Cards
+        </button>
+        <button class="nav-tab" data-view="personalize">
+          <span class="nav-jp">個別</span> Personalizer
+        </button>
+        <button class="nav-tab" data-view="etiquette">
+          <span class="nav-jp">礼儀</span> Etiquette &amp; Keigo
+        </button>
+        <button class="nav-tab" data-view="mock">
+          <span class="nav-jp">模擬</span> Mock Drill
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Translation Language">
+          <button class="seg-btn active" data-lang="en">EN</button>
+          <button class="seg-btn" data-lang="th">TH</button>
+          <button class="seg-btn" data-lang="both">EN+TH</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark Mode" aria-label="Toggle theme">
+          <span id="themeIcon"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main App Container -->
+  <main class="app-shell">
+    <!-- ==================== VIEW 1: STUDY CARDS ==================== -->
+    <section id="view-study" class="view-section active">
+      <div class="study-layout">
+        <!-- Sidebar Deck Browser -->
+        <aside class="deck-sidebar no-print">
+          <div class="progress-card">
+            <div class="progress-header">
+              <span class="progress-label">Interview Readiness</span>
+              <span class="progress-count" id="masteryCount">0 / 24 Mastered</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="masteryBar" style="width: 0%"></div>
+            </div>
+            <div class="progress-meta" id="profilePillBar">
+              <span class="profile-chip" id="activeProfileSummary">Profile: Default Template</span>
+              <button class="link-btn" id="jumpPersonalizeBtn">Customize →</button>
+            </div>
+          </div>
+
+          <div class="search-box">
+            <input type="search" id="cardSearch" placeholder="Search topic, kanji, English, ไทย..." autocomplete="off" />
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Visa / Track</label>
+            <div class="chip-row" id="visaFilters">
+              <button class="filter-chip active" data-visa="all">All</button>
+              <button class="filter-chip" data-visa="ssw">SSW 特定技能</button>
+              <button class="filter-chip" data-visa="ikusei">Ikusei 育成就労</button>
+              <button class="filter-chip" data-visa="corporate">Corporate / IT</button>
+              <button class="filter-chip" data-visa="baito">Baito / Student</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label">Category</label>
+            <div class="chip-row" id="categoryFilters">
+              <button class="filter-chip active" data-cat="all">All (24)</button>
+              <button class="filter-chip" data-cat="bookmarks">★ Saved</button>
+              <button class="filter-chip" data-cat="core">Core</button>
+              <button class="filter-chip" data-cat="motivation">Motivation</button>
+              <button class="filter-chip" data-cat="experience">Experience</button>
+              <button class="filter-chip" data-cat="work_style">Work Style</button>
+              <button class="filter-chip" data-cat="practical">Practical</button>
+              <button class="filter-chip" data-cat="closing">Closing</button>
+              <button class="filter-chip" data-cat="industry">Industries</button>
+            </div>
+          </div>
+
+          <div class="deck-list" id="deckList" role="listbox" aria-label="Interview Study Cards">
+            <!-- Populated by JS -->
+          </div>
+        </aside>
+
+        <!-- Active Editorial Study Card Stage -->
+        <div class="study-stage">
+          <!-- Card Controls Bar -->
+          <div class="card-toolbar no-print">
+            <div class="toolbar-left">
+              <button class="pill-toggle active" id="toggleFurigana" title="Show/hide furigana above kanji">あ Furigana</button>
+              <button class="pill-toggle" id="toggleRomaji" title="Show/hide Hepburn Romaji pronunciation">Aa Romaji</button>
+              <select id="recallModeSelect" class="pill-select" title="Active Recall Study Mode">
+                <option value="full">Mode: Full Text</option>
+                <option value="keywords">Mode: Blur Connectors</option>
+                <option value="audio_only">Mode: Hide Answer (Recall)</option>
+              </select>
+            </div>
+            <div class="toolbar-right">
+              <button class="pill-btn" id="bookmarkBtn" title="Bookmark this card">☆ Save</button>
+              <button class="pill-btn mastery-btn" id="masteryCycleBtn" title="Cycle mastery state">○ New</button>
+              <button class="pill-btn accent-outline" id="openExportBtn" title="Export clean PNG Study Card">⬇ Export PNG</button>
+            </div>
+          </div>
+
+          <!-- THE EDITORIAL STUDY CARD (Clean Print-Ready Sheet) -->
+          <article class="editorial-card" id="editorialCard">
+            <!-- Rendered dynamically by app.js -->
+          </article>
+
+          <!-- Shadowing & Speaking Practice Bar -->
+          <div class="shadow-dock no-print" id="shadowDock">
+            <div class="shadow-controls">
+              <button class="primary-btn" id="playAnswerBtn"><svg class="svg-ico" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg> Play Answer</button>
+              <button class="secondary-btn" id="shadowModeBtn" title="Plays one sentence, pauses so you can repeat aloud, then continues"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Shadow Mode</button>
+              <button class="secondary-btn" id="stopAudioBtn" hidden>■ Stop</button>
+              <div class="speed-pills" role="group" aria-label="Playback Speed">
+                <button class="speed-btn" data-rate="0.72">0.7x</button>
+                <button class="speed-btn active" data-rate="0.88">0.85x</button>
+                <button class="speed-btn" data-rate="1.0">1.0x</button>
+                <button class="speed-btn" data-rate="1.15">1.15x</button>
+              </div>
+              <button class="secondary-btn mic-btn" id="micPracticeBtn"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg> Speaking Check</button>
+              <button class="icon-btn" id="printCardBtn" title="Print / Save PDF"><svg class="svg-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></button>
+            </div>
+            <div class="shadow-status" id="shadowStatus">
+              Tip: Click any Japanese sentence on the card to hear just that line, or tap <strong>Shadow Mode</strong> to practice repeating aloud.
+            </div>
+            <div class="voice-check-panel" id="voiceCheckPanel" hidden>
+              <div class="voice-check-header">
+                <span class="voice-badge" id="voiceRecState">● Ready to listen (ja-JP)</span>
+                <div class="voice-actions">
+                  <button class="primary-btn small" id="startMicBtn">Start Speaking</button>
+                  <button class="secondary-btn small" id="stopMicBtn" hidden>Finish &amp; Score</button>
+                </div>
+              </div>
+              <div class="voice-transcript" id="voiceTranscript">Press "Start Speaking" and read the Japanese answer aloud...</div>
+              <div class="voice-score-box" id="voiceScoreBox" hidden></div>
+            </div>
+          </div>
+
+          <!-- Depth Panels: Interviewer Intent, Vocabulary & Follow-Up -->
+          <div class="depth-grid no-print" id="cardDepthPanels">
+            <!-- Rendered dynamically by app.js -->
+          </div>
+
+          <!-- Card Prev/Next Navigation -->
+          <div class="card-pager no-print">
+            <button class="secondary-btn" id="prevCardBtn">← Previous Card</button>
+            <span class="pager-counter" id="pagerCounter">1 / 24</span>
+            <button class="secondary-btn" id="nextCardBtn">Next Card →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: PERSONAL SCRIPT STUDIO ==================== -->
+    <section id="view-personalize" class="view-section">
+      <div class="studio-layout">
+        <div class="studio-form-pane">
+          <div class="section-head">
+            <h1>Personal Script Studio <span class="jp-sub">自己紹介・カスタム</span></h1>
+            <p>Fill in your profile once to personalize every slotted study card (「自己紹介」「志望動機」「日本語の勉強」「過去の経験」「技術スキル」「面接マナー」) with crisp furigana and audio.</p>
+          </div>
+
+          <div class="preset-bar">
+            <span class="filter-label">1-Click Demo Presets</span>
+            <div class="preset-chips" id="presetChips"></div>
+          </div>
+
+          <form id="profileForm" class="profile-form">
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="pfNameEn">Your Name (English)</label>
+                <div class="input-with-btn">
+                  <input type="text" id="pfNameEn" placeholder="e.g. Lama Buddha / Somchai" />
+                  <button type="button" class="secondary-btn small" id="autoKatakanaBtn">→ カタカナ</button>
+                </div>
+              </div>
+              <div class="field">
+                <label for="pfNameKata">Name in Katakana (カタカナ) *</label>
+                <input type="text" id="pfNameKata" placeholder="e.g. ラマ・ブッダ" />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="pfAge">Age (年齢)</label>
+                <input type="number" id="pfAge" min="15" max="70" placeholder="23" />
+              </div>
+              <div class="field">
+                <label for="pfStudyDuration">Japanese Study Duration (JP w/ optional furigana)</label>
+                <input type="text" id="pfStudyDuration" placeholder="1年間(いちねんかん)" />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="pfHobby1">Hobby 1 (Japanese)</label>
+                <input type="text" id="pfHobby1" placeholder="料理(りょうり)" />
+              </div>
+              <div class="field">
+                <label for="pfHobby2">Hobby 2 (Japanese)</label>
+                <input type="text" id="pfHobby2" placeholder="ダンス" />
+              </div>
+            </div>
+
+            <div class="hobby-quick-picks">
+              <span class="mini-label">Quick Hobbies (click to fill):</span>
+              <div class="chip-row" id="hobbyQuickChips"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="pfIndustry">Target Industry / Interest (Card 06 — 志望動機)</label>
+                <input type="text" id="pfIndustry" placeholder="お客様(きゃくさま)に喜(よろこ)んでいただける接客(せっきゃく)の仕事(しごと)" />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="pfPastRole">Previous Role / Study (Card 09)</label>
+                <input type="text" id="pfPastRole" placeholder="飲食店(いんしょくてん)のスタッフ" />
+              </div>
+              <div class="field">
+                <label for="pfPastDuration">Previous Duration (Card 09)</label>
+                <input type="text" id="pfPastDuration" placeholder="2年間(にねんかん)" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="pfMainDuty">Main Duties / Responsibilities (Card 09)</label>
+                <input type="text" id="pfMainDuty" placeholder="接客(せっきゃく)・レジ・清掃業務(せいそうぎょうむ)" />
+              </div>
+            </div>
+
+            <div class="form-row two-col">
+              <div class="field">
+                <label for="pfTechDomain">Tech / Specialty Domain (Card 24)</label>
+                <input type="text" id="pfTechDomain" placeholder="Webアプリ開発(かいはつ)" />
+              </div>
+              <div class="field">
+                <label for="pfKeySkill">Key Skill (Card 24)</label>
+                <input type="text" id="pfKeySkill" placeholder="課題解決力(かだいかいけつりょく)とチーム開発(かいはつ)" />
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="primary-btn">Save &amp; Personalize All Cards</button>
+              <button type="button" class="secondary-btn" id="resetProfileBtn">Reset to Default</button>
+              <span class="save-toast" id="profileSavedToast" hidden>✓ Saved! All slotted cards updated.</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="studio-preview-pane">
+          <div class="preview-header">
+            <span class="filter-label">Live Personalized Card Preview</span>
+            <div class="preview-actions">
+              <select id="previewCardSelect" class="pill-select">
+                <option value="core_03_self_intro_detailed">Card 03: Detailed Self-Intro</option>
+                <option value="core_02_self_intro_concise">Card 02: Concise Self-Intro</option>
+                <option value="mot_06_why_this_company">Card 06: Why This Company</option>
+                <option value="mot_08_japanese_study">Card 08: Japanese Study Habits</option>
+                <option value="exp_09_past_experience">Card 09: Past Experience</option>
+                <option value="ind_24_tech_corporate">Card 24: Tech / Office</option>
+              </select>
+              <button class="primary-btn small" id="studioExportBtn">⬇ Export PNG</button>
+            </div>
+          </div>
+          <div class="editorial-card compact-preview" id="studioLivePreview"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ETIQUETTE & KEIGO ==================== -->
+    <section id="view-etiquette" class="view-section">
+      <div class="content-wrap">
+        <div class="section-head">
+          <h1>Japanese Interview Etiquette &amp; Keigo <span class="jp-sub">面接マナー・敬語</span></h1>
+          <p>In Japan, how you enter, bow, ask for repetition, and exit often weighs as heavily as your verbal answers. Tap any phrase to hear native pronunciation.</p>
+        </div>
+
+        <div class="etiquette-grid" id="etiquetteGrid"></div>
+
+        <div class="keigo-panel">
+          <h2>Golden Spoken Interview Keigo Cheat-Sheet <span class="jp-sub">面接の必須敬語</span></h2>
+          <p class="muted-note">Remember: use <strong>御社 (おんしゃ)</strong> when speaking in an interview, never 貴社 (きしゃ — written resumes/emails only)!</p>
+          <div class="table-wrap">
+            <table class="keigo-table">
+              <thead>
+                <tr>
+                  <th>Avoid (Casual / Written)</th>
+                  <th>Use in Interview (敬語)</th>
+                  <th>Meaning (EN / ไทย)</th>
+                  <th>Audio</th>
+                </tr>
+              </thead>
+              <tbody id="keigoTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: MOCK INTERVIEW DRILL ==================== -->
+    <section id="view-mock" class="view-section">
+      <div class="content-wrap narrow">
+        <div class="section-head">
+          <h1>Mock Interview Simulator <span class="jp-sub">模擬面接トレーニング</span></h1>
+          <p>Practice a realistic 5-question Japanese interview sequence under light time pressure. Listen to the interviewer, speak aloud, then reveal your personalized model answer.</p>
+        </div>
+
+        <!-- Setup Screen -->
+        <div class="mock-setup-card" id="mockSetupPanel">
+          <div class="form-row two-col">
+            <div class="field">
+              <label for="mockTrackSelect">Target Visa / Interview Track</label>
+              <select id="mockTrackSelect" class="pill-select full-width">
+                <option value="all">All General Interview Questions</option>
+                <option value="ssw">SSW (特定技能 — Caregiving, Hospitality, Factory)</option>
+                <option value="ikusei">Ikusei Shuro (育成就労 — Skill Development)</option>
+                <option value="corporate">Corporate / IT Engineer (技術・人文知識)</option>
+                <option value="baito">Part-Time / Student (アルバイト・留学)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mockListenMode">Question Display Mode</label>
+              <select id="mockListenMode" class="pill-select full-width">
+                <option value="visible">Show Question Text + Audio</option>
+                <option value="audio_only">Listening Challenge (Audio First, Reveal Text)</option>
+              </select>
+            </div>
+          </div>
+          <button class="primary-btn large" id="startMockBtn">Start 5-Question Mock Interview ▶</button>
+        </div>
+
+        <!-- Active Mock Question Stage -->
+        <div class="mock-stage-card" id="mockStagePanel" hidden></div>
+
+        <!-- Final Scorecard -->
+        <div class="mock-summary-card" id="mockSummaryPanel" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav no-print" aria-label="Mobile Navigation">
+    <button class="mnav-btn active" data-view="study"><span>冊</span>Study</button>
+    <button class="mnav-btn" data-view="personalize"><span>編</span>Custom</button>
+    <button class="mnav-btn" data-view="etiquette"><span>礼</span>Manner</button>
+    <button class="mnav-btn" data-view="mock"><span>練</span>Mock</button>
+  </nav>
+
+  <!-- PNG Export Modal -->
+  <div class="modal-backdrop no-print" id="exportModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+      <div class="modal-header">
+        <h2 id="exportModalTitle">Export Study Card (PNG)</h2>
+        <button class="icon-btn" id="closeExportModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-controls">
+        <label class="inline-opt">
+          Format:
+          <select id="exportFormat" class="pill-select">
+            <option value="reel">Vertical 9:16 (1080×1920 Reels / Phone)</option>
+            <option value="sheet">Portrait 3:4 (1080×1440 Study Sheet)</option>
+          </select>
+        </label>
+        <label class="inline-opt">
+          Style:
+          <select id="exportTheme" class="pill-select">
+            <option value="light">Classic Minimalist White</option>
+            <option value="dark">Night Mode Dark</option>
+          </select>
+        </label>
+        <label class="inline-opt">
+          Language:
+          <select id="exportLang" class="pill-select">
+            <option value="en">English</option>
+            <option value="th">ภาษาไทย (Thai)</option>
+          </select>
+        </label>
+        <label class="inline-opt check">
+          <input type="checkbox" id="exportFurigana" checked /> Furigana
+        </label>
+      </div>
+      <div class="export-preview-stage">
+        <img id="exportPreviewImg" alt="Generated Japanese interview study card preview" />
+      </div>
+      <div class="modal-footer">
+        <button class="secondary-btn" id="closeExportBtn2">Cancel</button>
+        <button class="primary-btn" id="downloadPngBtn">⬇ Download HD PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast no-print" id="globalToast" hidden></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

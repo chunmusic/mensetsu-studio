@@ -1,0 +1,32 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mensetsu-studio
+  namespace: mensetsu-studio
+  labels:
+    app.kubernetes.io/name: mensetsu-studio
+    app.kubernetes.io/component: web
+  annotations:
+    # Uncomment if using cert-manager for automatic Let's Encrypt HTTPS
+    # (HTTPS unlocks PWA install + browser Microphone Speaking Check on mobile!)
+    # cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+spec:
+  # Set to "nginx", "traefik", etc. to match your cluster's IngressClass
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - mensetsu.example.com
+      secretName: mensetsu-studio-tls
+  rules:
+    - host: mensetsu.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: mensetsu-studio
+                port:
+                  name: http

@@ -1,0 +1,11 @@
+.git
+.gitignore
+README.md
+server.py
+data/
+deploy/k8s/
+deploy/mensetsu-studio.service
+docker-compose.yml
+*.log
+__pycache__/
+.DS_Store

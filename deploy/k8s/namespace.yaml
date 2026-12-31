@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mensetsu-studio
+  labels:
+    app.kubernetes.io/name: mensetsu-studio
+    app.kubernetes.io/part-of: mensetsu-studio
+    pod-security.kubernetes.io/enforce: restricted
+    pod-security.kubernetes.io/audit: restricted
+    pod-security.kubernetes.io/warn: restricted

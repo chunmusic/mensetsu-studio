@@ -1,0 +1,16 @@
+{
+  "name": "Mensetsu Studio — Japanese Job Interview Prep",
+  "short_name": "Mensetsu Studio",
+  "description": "Minimalist Japanese job interview study cards with furigana, personal script builder, native audio shadowing, etiquette guide, and PNG card export.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F6F2",
+  "theme_color": "#C53D2F",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='24' fill='%23C53D2F'/%3E%3Ctext x='64' y='84' font-family='sans-serif' font-size='64' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3E面%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
