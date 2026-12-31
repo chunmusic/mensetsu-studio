@@ -9,3 +9,4 @@ docker-compose.yml
 *.log
 __pycache__/
 .DS_Store
+docs/

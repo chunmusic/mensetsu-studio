@@ -78,3 +78,8 @@ kubectl -n mensetsu-studio port-forward svc/mensetsu-studio 8080:80
 ```
 
 See the full architecture guide, Mermaid diagrams, security matrix, capacity sizing, and Day-2 troubleshooting runbook in [`docs/CONTAINER_K8S_DEPLOYMENT.md`](./docs/CONTAINER_K8S_DEPLOYMENT.md).
+
+## Documentation
+- [Container & Kubernetes Deployment Guide](./docs/CONTAINER_K8S_DEPLOYMENT.md) — Architecture diagrams, Pod Security Restricted setup, Docker Compose, EKS/GKE/k3s playbooks, and Day-2 runbook.
+- [Product & Technical Deep Research Blueprint](./docs/APP_IMPLEMENTATION_RESEARCH.md) — Market analysis, competitor gaps, feature roadmap, furigana & speech AI architecture, and PostgreSQL schema.
+- [Japanese Interview Content Library](./docs/JAPANESE_INTERVIEW_CONTENT_LIBRARY.md) — All 24 interview Q&A study cards, 5 etiquette modules, Keigo cheat-sheet, and personalization slot dictionary.
